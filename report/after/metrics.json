@@ -1,0 +1,586 @@
+{
+ "url": "file:///home/canh/Code/ifactis-html/index.html?lang=ja",
+ "widths": {
+  "320": {
+   "overflow": 0,
+   "pageHeight": 28292,
+   "small": [
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Voices"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Solutions"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Case Studies"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Our Approach"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Born in the Factory"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "EVENTS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "NEWS"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "How It Works"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "FAQ"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Contact"
+    },
+    {
+     "sel": "span.contact-kicker-en",
+     "fs": 11.5,
+     "sample": "FOR MANUFACTURERS"
+    },
+    {
+     "sel": "span.contact-kicker-en",
+     "fs": 11.5,
+     "sample": "DOCUMENTS"
+    },
+    {
+     "sel": "span.contact-kicker-en",
+     "fs": 11.5,
+     "sample": "FOR PARTNERS"
+    }
+   ],
+   "fails": [],
+   "breaks": [
+    {
+     "sel": "a.link-arrow",
+     "text": "この事例に｜ついて相談す"
+    }
+   ],
+   "heroCta": {
+    "top": 455,
+    "bottom": 507
+   },
+   "sections": [
+    "fv",
+    "next-event",
+    "voices",
+    "products",
+    "cases",
+    "about",
+    "origin",
+    null,
+    "flow",
+    "faq",
+    "contact"
+   ]
+  },
+  "390": {
+   "overflow": 0,
+   "pageHeight": 26215,
+   "small": [
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Voices"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Solutions"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Case Studies"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Our Approach"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Born in the Factory"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "EVENTS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "NEWS"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "How It Works"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "FAQ"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Contact"
+    },
+    {
+     "sel": "span.contact-kicker-en",
+     "fs": 11.5,
+     "sample": "FOR MANUFACTURERS"
+    },
+    {
+     "sel": "span.contact-kicker-en",
+     "fs": 11.5,
+     "sample": "DOCUMENTS"
+    },
+    {
+     "sel": "span.contact-kicker-en",
+     "fs": 11.5,
+     "sample": "FOR PARTNERS"
+    }
+   ],
+   "fails": [],
+   "breaks": [
+    {
+     "sel": "p.kw-quote",
+     "text": "、何を基準に｜していますか"
+    }
+   ],
+   "heroCta": {
+    "top": 510,
+    "bottom": 568
+   },
+   "sections": [
+    "fv",
+    "next-event",
+    "voices",
+    "products",
+    "cases",
+    "about",
+    "origin",
+    null,
+    "flow",
+    "faq",
+    "contact"
+   ]
+  },
+  "768": {
+   "overflow": 0,
+   "pageHeight": 20857,
+   "small": [
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Voices"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Solutions"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Case Studies"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Our Approach"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Born in the Factory"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "EVENTS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "NEWS"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "How It Works"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "FAQ"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Contact"
+    },
+    {
+     "sel": "span.contact-kicker-en",
+     "fs": 11.5,
+     "sample": "FOR MANUFACTURERS"
+    },
+    {
+     "sel": "span.contact-kicker-en",
+     "fs": 11.5,
+     "sample": "DOCUMENTS"
+    },
+    {
+     "sel": "span.contact-kicker-en",
+     "fs": 11.5,
+     "sample": "FOR PARTNERS"
+    }
+   ],
+   "fails": [],
+   "breaks": [],
+   "heroCta": {
+    "top": 593,
+    "bottom": 651
+   },
+   "sections": [
+    "fv",
+    "next-event",
+    "voices",
+    "products",
+    "cases",
+    "about",
+    "origin",
+    null,
+    "flow",
+    "faq",
+    "contact"
+   ]
+  },
+  "1440": {
+   "overflow": 0,
+   "pageHeight": 14658,
+   "small": [
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Voices"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Solutions"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Case Studies"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Our Approach"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Born in the Factory"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "EVENTS"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "NEWS"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "How It Works"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "FAQ"
+    },
+    {
+     "sel": "span.eb-en",
+     "fs": 12,
+     "sample": "Contact"
+    },
+    {
+     "sel": "span.contact-kicker-en",
+     "fs": 11.5,
+     "sample": "FOR MANUFACTURERS"
+    },
+    {
+     "sel": "span.contact-kicker-en",
+     "fs": 11.5,
+     "sample": "DOCUMENTS"
+    },
+    {
+     "sel": "span.contact-kicker-en",
+     "fs": 11.5,
+     "sample": "FOR PARTNERS"
+    }
+   ],
+   "fails": [],
+   "breaks": [
+    {
+     "sel": "p.kw-quote",
+     "text": "、何を基準に｜していますか"
+    }
+   ],
+   "heroCta": {
+    "top": 684,
+    "bottom": 742
+   },
+   "sections": [
+    "fv",
+    "next-event",
+    "voices",
+    "products",
+    "cases",
+    "about",
+    "origin",
+    null,
+    "flow",
+    "faq",
+    "contact"
+   ]
+  }
+ },
+ "firstView": {
+  "390x844": {
+   "ctaTop": 510,
+   "ctaBottom": 568,
+   "vh": 844,
+   "visible": true
+  },
+  "375x667": {
+   "ctaTop": 465,
+   "ctaBottom": 523,
+   "vh": 667,
+   "visible": true
+  },
+  "360x800": {
+   "ctaTop": 546,
+   "ctaBottom": 598,
+   "vh": 800,
+   "visible": true
+  },
+  "320x568": {
+   "ctaTop": 455,
+   "ctaBottom": 507,
+   "vh": 568,
+   "visible": true
+  }
+ }
+}

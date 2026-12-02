@@ -112,13 +112,14 @@
 
     <nav class="gnav" id="gnav" aria-label="グローバルナビゲーション" data-i18n-attr="aria-label:a11y.gnav">
       <ul>
-        <li><a href="#about" data-i18n="nav.about">iFactiSとは</a></li>
         <li><a href="#products" data-i18n="nav.products">製品・サービス</a></li>
         <li><a href="#cases" data-i18n="nav.cases">導入事例</a></li>
-        <li><a href="#news" data-i18n="nav.news">ニュース</a></li>
+        <li><a href="#about" data-i18n="nav.about">iFactiSとは</a></li>
         <li><a href="#events" data-i18n="nav.events">イベント</a></li>
-        <li><a href="#contact" data-track="nav_partner" data-i18n="nav.partners">パートナー募集</a></li>
+        <li><a href="#flow" data-i18n="nav.flow">導入の流れ</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">よくある質問</a></li>
         <li class="gnav-cta"><a class="btn btn-red" href="#contact" data-track="nav_contact_sp"><span data-i18n="cta.contact">お問い合わせ</span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a></li>
+        <li class="gnav-cta gnav-cta-sub"><a class="btn btn-outline" href="#contact-material" data-track="nav_material_sp"><span data-i18n="cta.material">サービス資料を請求する</span></a></li>
       </ul>
     </nav>
 
@@ -143,7 +144,6 @@
 </header>
 
 <main>
-
 <!-- ======================================================================
      First view（現場の写真を全面に。本番は一井グループ工場で撮影した写真・動画に差し替え）
      ====================================================================== -->
@@ -161,7 +161,7 @@
 
   <div class="container fv-inner">
     <div class="fv-copy">
-      <p class="fv-badge"><span class="dot-red"></span><span data-i18n="hero.badge">製造業がつくった、製造業のためのソリューション</span></p>
+      <p class="fv-badge"><span class="dot-red"></span><span data-i18n="hero.badge">製造業がつくった、<wbr>製造業のための<wbr>ソリューション</span></p>
       <h1 class="fv-title" id="hero-title" data-i18n="hero.title"><span class="line">現場の<span class="mark">職人知</span>を、</span><span class="line">誰でも使える</span><span class="line accent">仕組みに。</span></h1>
 
       <!-- 「これまで」→「iFactiS で」を順番に切り替えて見せる（main.js） -->
@@ -172,33 +172,48 @@
         <li><s data-i18n="swap.4a">口頭の指示</s><span class="fv-arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></span><b data-i18n="swap.4b">母国語の手順書</b></li>
       </ul>
 
-      <p class="fv-lead" data-i18n="hero.lead2">自動車部品メーカーの<strong>一井グループ</strong>が、自分たちの工場で困り、試し、磨いてきた製造業向けソリューションです。</p>
+      <!-- #12 サービスの種類と範囲を一文で。#8 一井グループとの関係は CTA の下に補足として -->
+      <p class="fv-lead" data-i18n="hero.lead3">生産管理・<wbr>作業指示・<wbr>検査・<wbr>在庫・<wbr>出荷まで。<br class="br-pc">工場の“人頼み”を<wbr>減らす<wbr>現場向けの<wbr>システムを、<wbr><strong>いちばん<wbr>困っている<wbr>工程から</strong><wbr>導入できます。</p>
       <div class="fv-cta">
         <a class="btn btn-red" href="#contact" data-track="hero_contact"><span data-i18n="cta.consult">業務改善を相談する</span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
         <a class="btn btn-ghost" href="#products" data-track="hero_products" data-i18n="hero.products">製品・サービスを見る</a>
       </div>
+      <p class="fv-origin"><span data-i18n="hero.origin">自動車部品メーカーの一井グループが、自社工場で試し、磨いてきた仕組みです。</span><a href="#origin" data-track="hero_origin"><span data-i18n="hero.originLink">開発の背景</span><svg class="icon icon-s"><use href="#i-arrow"/></svg></a></p>
+      <!-- #8 製品への入口：工程を押すと、製品一覧（工程から探す）をその工程でしぼり込んで表示 -->
+      <nav class="fv-stages" aria-label="工程から製品を探す" data-i18n-attr="aria-label:a11y.fvStages">
+        <p class="fv-stages-label" data-i18n="hero.stages">工程から探す</p>
+        <ul>
+          <li><a href="#products" data-stage-link="plan" data-track="hero_stage_plan" data-i18n="stage.plan">生産計画</a></li>
+          <li><a href="#products" data-stage-link="source" data-track="hero_stage_source" data-i18n="stage.source">調達</a></li>
+          <li><a href="#products" data-stage-link="make" data-track="hero_stage_make" data-i18n="stage.make">製造</a></li>
+          <li><a href="#products" data-stage-link="quality" data-track="hero_stage_quality" data-i18n="stage.quality">品質管理</a></li>
+          <li><a href="#products" data-stage-link="maintain" data-track="hero_stage_maintain" data-i18n="stage.maintain">設備保全</a></li>
+          <li><a href="#products" data-stage-link="deliver" data-track="hero_stage_deliver" data-i18n="stage.logistics">物流・出荷</a></li>
+        </ul>
+      </nav>
     </div>
   </div>
 
-  <!-- 実績（機械の銘板のように） -->
+  <!-- 実績（機械の銘板のように）。#13 何を数えているかを国名・言語名で明記。範囲・定義は確認中 -->
   <div class="fv-spec">
     <ul class="container fv-spec-inner" data-stagger>
       <li class="fv-stat">
         <span class="fv-stat-icon" aria-hidden="true"><svg class="icon"><use href="#i-globe"/></svg></span>
-        <span class="fv-stat-label" data-i18n="facts.countries">稼働している国</span>
-        <span class="fv-stat-value"><b>3</b><span class="fv-stat-unit" data-i18n="facts.countriesUnit">ヵ国</span><span class="fv-chips"><i>JP</i><i>ID</i><i>VN</i></span></span>
+        <span class="fv-stat-value"><b>3</b><span class="fv-stat-unit" data-i18n="facts.countriesUnit">ヵ国</span></span>
+        <span class="fv-stat-label"><span data-i18n="facts.countries2">iFactiSが稼働している国</span><span class="fv-stat-detail" data-i18n="facts.countriesList">日本・インドネシア・ベトナム</span></span>
       </li>
       <li class="fv-stat">
         <span class="fv-stat-icon" aria-hidden="true"><svg class="icon"><use href="#i-lang"/></svg></span>
-        <span class="fv-stat-label" data-i18n="facts.langs">現場画面の対応言語</span>
-        <span class="fv-stat-value"><b>4</b><span class="fv-stat-unit" data-i18n="facts.langsUnit">言語</span><span class="fv-chips"><i>JA</i><i>EN</i><i>ID</i><i>VI</i></span></span>
+        <span class="fv-stat-value"><b>4</b><span class="fv-stat-unit" data-i18n="facts.langsUnit">言語</span></span>
+        <span class="fv-stat-label"><span data-i18n="facts.langs2">現場画面の表示言語</span><span class="fv-stat-detail" data-i18n="facts.langsList">日本語・英語・インドネシア語・ベトナム語</span></span>
       </li>
       <li class="fv-stat">
         <span class="fv-stat-icon" aria-hidden="true"><svg class="icon"><use href="#i-factory"/></svg></span>
-        <span class="fv-stat-label" data-i18n="fv.inhouseNote">量産ラインで実証</span>
         <span class="fv-stat-value"><b class="fv-stat-jp" data-i18n="fv.inhouse">自社工場</b></span>
+        <span class="fv-stat-label"><span data-i18n="fv.inhouseNote2">一井グループの量産ラインで実証</span></span>
       </li>
     </ul>
+    <p class="container fv-spec-note"><span class="tbd" data-i18n="tbd.checking">確認中</span><span data-i18n="facts.note">稼働国・表示言語の数え方と対象製品は確認中です。</span></p>
   </div>
 </section>
 
@@ -208,7 +223,7 @@
     <a class="ticket" href="#events" data-track="hero_event">
       <span class="ticket-label">NEXT EVENT</span>
       <span class="ticket-date"><b>2026.12.10</b><span data-i18n="ticket.time">THU 14:00–15:00</span></span>
-      <span class="ticket-title"><span class="badge badge-red" data-i18n="badge.open">受付中</span><span data-i18n="ticket.title">現場から始める生産管理セミナー</span><small data-i18n="ticket.meta">オンライン開催・参加無料｜工場長・生産管理ご担当者向け</small></span>
+      <span class="ticket-title"><span class="badge badge-red" data-i18n="badge.open">受付中</span><span data-i18n="ticket.title2">現場から始める<wbr>生産管理セミナー</span><small><b class="ticket-free" data-i18n="ticket.free">参加無料</b><span data-i18n="ticket.meta2">オンライン開催｜<wbr>工場長・<wbr>生産管理ご担当者向け</span></small></span>
       <span class="ticket-cta"><span data-i18n="ticket.cta">詳細・お申し込み</span><svg class="icon icon-s"><use href="#i-arrow"/></svg></span>
       <!-- マスコット：セミナーへようこそ -->
       <span class="mascot mascot--hello" aria-hidden="true"><picture><source srcset="assets/img/mascot/mascot-wave.webp" type="image/webp"><img src="assets/img/mascot/mascot-wave.png" alt="" width="411" height="440" loading="lazy" decoding="async"></picture></span>
@@ -222,13 +237,13 @@
 <section class="sec sec-soft grid-paper voices" aria-labelledby="voices-title">
   <div class="container">
     <div class="sec-head-center reveal">
-      <p class="eyebrow">Voices<span class="jp">現場の声</span></p>
+      <p class="eyebrow"><span class="eb-jp">現場の声</span><span class="eb-en">Voices</span></p>
       <h2 class="sec-title" id="voices-title" data-i18n="voices.title">こんな声、<br class="br-sp">あなたの工場でも<br class="br-sp">聞きませんか。</h2>
       <p class="sec-lead" data-i18n="voices.lead">iFactiSは、製造業の現場で実際に交わされている言葉から生まれました。</p>
       <!-- マスコット：考える -->
       <div class="mascot mascot--think" aria-hidden="true" data-anim>
         <picture><source srcset="assets/img/mascot/mascot-think.webp" type="image/webp"><img src="assets/img/mascot/mascot-think.png" alt="" width="273" height="440" loading="lazy" decoding="async"></picture>
-        <p class="mascot-bubble tail-b" data-i18n="mascot.think">うちの工場にも、<br>ありそう…？</p>
+        <p class="mascot-bubble tail-b" data-i18n="mascot.think2">ひとつでも、<br>当てはまりますか？</p>
       </div>
     </div>
 
@@ -237,6 +252,7 @@
         <div class="voice-bubble">
           <div class="voice-head"><span class="voice-tag" data-i18n="voice.1.tag">属人化</span><span class="voice-no">VOICE 01</span></div>
           <p class="voice-text" data-i18n="voice.1">あの人が休むと、<span class="mark">止まってしまう工程</span>がある。</p>
+          <p class="voice-rel"><span class="voice-rel-label" data-i18n="voice.rel">関連する製品</span><a href="https://lp.ifactis.com/worktag/" target="_blank" rel="noopener" data-track="voice1_worktag">WorkTag<svg class="icon"><use href="#i-ext"/></svg></a><a href="https://lp.ifactis.com/talentline/" target="_blank" rel="noopener" data-track="voice1_talentline">TalentLine<svg class="icon"><use href="#i-ext"/></svg></a></p>
         </div>
         <p class="voice-who"><span class="avatar"><svg class="icon"><use href="#i-user"/></svg></span><span data-i18n="voice.1.who">工場長</span></p>
       </li>
@@ -244,6 +260,7 @@
         <div class="voice-bubble">
           <div class="voice-head"><span class="voice-tag" data-i18n="voice.2.tag">教育の負担</span><span class="voice-no">VOICE 02</span></div>
           <p class="voice-text" data-i18n="voice.2">同じことを、<span class="mark">何度も、何人にも</span>教えている。</p>
+          <p class="voice-rel"><span class="voice-rel-label" data-i18n="voice.rel">関連する製品</span><a href="https://lp.ifactis.com/worktag/" target="_blank" rel="noopener" data-track="voice2_worktag">WorkTag<svg class="icon"><use href="#i-ext"/></svg></a><a href="https://lp.ifactis.com/knowledge/20260911/" target="_blank" rel="noopener" data-track="voice2_knowledge">Knowledge<svg class="icon"><use href="#i-ext"/></svg></a></p>
         </div>
         <p class="voice-who"><span class="avatar"><svg class="icon"><use href="#i-helmet"/></svg></span><span data-i18n="voice.2.who">現場監督者</span></p>
       </li>
@@ -251,6 +268,7 @@
         <div class="voice-bubble">
           <div class="voice-head"><span class="voice-tag" data-i18n="voice.3.tag">情報の分散</span><span class="voice-no">VOICE 03</span></div>
           <p class="voice-text" data-i18n="voice.3">情報が、紙とExcelと口頭に<span class="mark">バラバラ</span>にある。</p>
+          <p class="voice-rel"><span class="voice-rel-label" data-i18n="voice.rel">関連する製品</span><a href="https://lp.ifactis.com/nexus/" target="_blank" rel="noopener" data-track="voice3_nexus">Nexus<svg class="icon"><use href="#i-ext"/></svg></a></p>
         </div>
         <p class="voice-who"><span class="avatar"><svg class="icon"><use href="#i-user"/></svg></span><span data-i18n="voice.3.who">生産管理</span></p>
       </li>
@@ -258,6 +276,7 @@
         <div class="voice-bubble">
           <div class="voice-head"><span class="voice-tag" data-i18n="voice.4.tag">人のせいになる</span><span class="voice-no">VOICE 04</span></div>
           <p class="voice-text" data-i18n="voice.4">不具合が出ると、結局<span class="mark">“人のミス”</span>で片付けてしまう。</p>
+          <p class="voice-rel"><span class="voice-rel-label" data-i18n="voice.rel">関連する製品</span><a href="https://lp.ifactis.com/vision/" target="_blank" rel="noopener" data-track="voice4_vision">Vision<svg class="icon"><use href="#i-ext"/></svg></a></p>
         </div>
         <p class="voice-who"><span class="avatar"><svg class="icon"><use href="#i-helmet"/></svg></span><span data-i18n="voice.4.who">品質保証</span></p>
       </li>
@@ -265,6 +284,7 @@
         <div class="voice-bubble">
           <div class="voice-head"><span class="voice-tag" data-i18n="voice.5.tag">技能伝承</span><span class="voice-no">VOICE 05</span></div>
           <p class="voice-text" data-i18n="voice.5">ベテランの技を、<span class="mark">辞めてしまう前に</span>会社に残したい。</p>
+          <p class="voice-rel"><span class="voice-rel-label" data-i18n="voice.rel">関連する製品</span><a href="https://lp.ifactis.com/knowledge/20260911/" target="_blank" rel="noopener" data-track="voice5_knowledge">Knowledge<svg class="icon"><use href="#i-ext"/></svg></a></p>
         </div>
         <p class="voice-who"><span class="avatar"><svg class="icon"><use href="#i-user"/></svg></span><span data-i18n="voice.5.who">経営者</span></p>
       </li>
@@ -272,10 +292,12 @@
         <div class="voice-bubble">
           <div class="voice-head"><span class="voice-tag" data-i18n="voice.6.tag">管理の負担</span><span class="voice-no">VOICE 06</span></div>
           <p class="voice-text" data-i18n="voice.6">システムを入れたら、<span class="mark">入力作業が増えた</span>だけだった。</p>
+          <p class="voice-rel"><span class="voice-rel-label" data-i18n="voice.rel6">まずは整理から</span><a href="#contact" data-track="voice6_consult"><span data-i18n="cta.talk2">個別に相談する</span><svg class="icon"><use href="#i-arrow"/></svg></a></p>
         </div>
         <p class="voice-who"><span class="avatar"><svg class="icon"><use href="#i-helmet"/></svg></span><span data-i18n="voice.6.who">現場リーダー</span></p>
       </li>
     </ul>
+    <p class="note voices-note" data-i18n="voices.note">※製造業の現場でよく聞くお悩みの例です。関連する製品は、お悩みに近いものをご案内しています。</p>
 
     <!-- 6つの声 → 共通の原因（仕組み） -->
     <div class="voices-answer" data-anim>
@@ -296,6 +318,444 @@
         <p class="va-sub" data-i18n="voices.answerSub">iFactiSは、人を責めずに済む現場を、仕組みでつくります。</p>
       </div>
     </div>
+
+    <!-- #14 次の行動：ひとつでも当てはまったら → 相談／資料請求／製品一覧 -->
+    <div class="next-cta reveal">
+      <p class="next-cta-lead" data-i18n="voices.ctaLead">ひとつでも当てはまったら、<br class="br-sp">まずは現場の状況をお聞かせください。</p>
+      <div class="next-cta-btns">
+        <a class="btn btn-red" href="#contact" data-track="voices_contact"><span data-i18n="cta.consult">業務改善を相談する</span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-outline" href="#contact-material" data-track="voices_material"><span data-i18n="cta.material">サービス資料を請求する</span></a>
+      </div>
+      <a class="link-arrow" href="#products" data-track="voices_products"><span data-i18n="voices.ctaProducts">工程ごとの製品を見る</span><svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     Products
+     ====================================================================== -->
+<section class="sec" id="products" aria-labelledby="products-title">
+  <div class="container">
+    <div class="pm-head">
+      <div class="pm-head-text reveal">
+        <p class="eyebrow"><span class="eb-jp">工程別ソリューション</span><span class="eb-en">Solutions</span></p>
+        <h2 class="sec-title" id="products-title" data-i18n="products.title">工程ごとに、<br>ちょうどいい道具を。</h2>
+        <!-- #26 リード文は要点だけに（一覧の説明は表の直上の1文に集約） -->
+        <p class="sec-lead" data-i18n="products.lead3">すべてを一度に変える必要はありません。いちばん困っている工程から、小さく始められます。</p>
+      </div>
+      <!-- マスコット：操作説明ではない一言に（#26） -->
+      <div class="mascot mascot--guide" aria-hidden="true" data-anim>
+        <picture><source srcset="assets/img/mascot/mascot-guide.webp" type="image/webp"><img src="assets/img/mascot/mascot-guide.png" alt="" width="388" height="440" loading="lazy" decoding="async"></picture>
+        <p class="mascot-bubble tail-r" data-i18n="mascot.guide3">小さく始めるのが、<br>おすすめです！</p>
+      </div>
+    </div>
+
+    <!-- #6 製品の探し方：お悩みから（カード）／工程から（表）。JS なしでは両方を表示 -->
+    <div class="ptabs" role="tablist" aria-label="製品の探し方" data-i18n-attr="aria-label:a11y.ptabs">
+      <button type="button" class="ptab" role="tab" id="ptab-problem" aria-controls="ppanel-problem" aria-selected="true"><svg class="icon"><use href="#i-help"/></svg><span data-i18n="products.tabProblem">お悩みから探す</span></button>
+      <button type="button" class="ptab" role="tab" id="ptab-stage" aria-controls="ppanel-stage" aria-selected="false"><svg class="icon"><use href="#i-factory"/></svg><span data-i18n="products.tabStage">工程から探す</span></button>
+    </div>
+
+    <div class="ppanel" id="ppanel-problem" role="tabpanel" aria-labelledby="ptab-problem">
+      <p class="pc-note"><span class="tbd" data-i18n="tbd.checking">確認中</span><span data-i18n="pc.note">製品の説明文と「AIの使いどころ」は、製品担当者に確認中の内容を含みます。</span></p>
+      <ul class="pcards" data-stagger>
+        <li>
+          <a class="pcard" href="https://lp.ifactis.com/nexus/" target="_blank" rel="noopener" data-track="pcard_nexus">
+            <p class="pc-problem"><span class="pc-q" data-i18n="pc.q">こんな課題に</span><span data-i18n="pc.nexus.problem">受注・計画・進捗の情報が、紙とExcelにバラバラ</span></p>
+            <div class="pc-prod">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-nexus"/></svg>
+              <span class="pc-ptext"><span class="pc-name"><small>iFactiS</small>Nexus</span><span class="pc-role" data-i18n="pr.nexus.cat">生産管理</span></span>
+            </div>
+            <p class="pc-desc" data-i18n="pc.nexus.desc">受注から計画、材料手配、進捗・実績、納品まで。生産の情報をひとつの流れでつなぎます。</p>
+            <span class="pc-more"><span data-i18n="link.productSite2">製品サイトを見る</span><svg class="icon"><use href="#i-ext"/></svg></span>
+          </a>
+        </li>
+        <li>
+          <a class="pcard" href="https://lp.ifactis.com/worktag/" target="_blank" rel="noopener" data-track="pcard_worktag">
+            <p class="pc-problem"><span class="pc-q" data-i18n="pc.q">こんな課題に</span><span data-i18n="pc.worktag.problem">「今日は何から作る？」を、毎朝口頭で伝えている</span></p>
+            <div class="pc-prod">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-worktag"/></svg>
+              <span class="pc-ptext"><span class="pc-name"><small>iFactiS</small>WorkTag</span><span class="pc-role" data-i18n="pr.worktag.cat">生産計画・<wbr>作業指示</span></span>
+            </div>
+            <p class="pc-desc" data-i18n="pc.worktag.desc">生産計画から作業指示タグまで。何を、どの順番で作るかが、現場で迷わず分かります。</p>
+            <span class="pc-more"><span data-i18n="link.productSite2">製品サイトを見る</span><svg class="icon"><use href="#i-ext"/></svg></span>
+          </a>
+        </li>
+        <li>
+          <a class="pcard" href="https://lp.ifactis.com/talentline/" target="_blank" rel="noopener" data-track="pcard_talentline">
+            <p class="pc-problem"><span class="pc-q" data-i18n="pc.q">こんな課題に</span><span data-i18n="pc.talentline.problem">誰をどこに配置するかが、ひとりの頭の中にしかない</span></p>
+            <div class="pc-prod">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-talentline"/></svg>
+              <span class="pc-ptext"><span class="pc-name"><small>iFactiS</small>TalentLine</span><span class="pc-role" data-i18n="pr.talentline.cat">人員配置</span></span>
+            </div>
+            <p class="pc-desc" data-i18n="pc.talentline.desc">必要人数に合わせた日々の人員配置を、特定の担当者だけに頼らずに組めるようにします。</p>
+            <span class="pc-more"><span data-i18n="link.productSite2">製品サイトを見る</span><svg class="icon"><use href="#i-ext"/></svg></span>
+          </a>
+        </li>
+        <li>
+          <a class="pcard" href="https://lp.ifactis.com/stockcore/" target="_blank" rel="noopener" data-track="pcard_stockcore">
+            <p class="pc-problem"><span class="pc-q" data-i18n="pc.q">こんな課題に</span><span data-i18n="pc.stockcore.problem">「あるはず」の材料が、実際には足りない</span></p>
+            <div class="pc-prod">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-stockcore"/></svg>
+              <span class="pc-ptext"><span class="pc-name"><small>iFactiS</small>StockCore</span><span class="pc-role" data-i18n="pr.stockcore.cat">材料・<wbr>在庫管理</span></span>
+            </div>
+            <p class="pc-desc" data-i18n="pc.stockcore.desc">計量と置き場の記録で、材料の在庫を実際の重さで確かめます。使用量や歩留まりの把握にも。</p>
+            <span class="pc-more"><span data-i18n="link.productSite2">製品サイトを見る</span><svg class="icon"><use href="#i-ext"/></svg></span>
+          </a>
+        </li>
+        <li>
+          <a class="pcard" href="https://lp.ifactis.com/vision/" target="_blank" rel="noopener" data-track="pcard_vision">
+            <p class="pc-problem"><span class="pc-q" data-i18n="pc.q">こんな課題に</span><span data-i18n="pc.vision.problem">検査や作業の抜けに、あとになって気づく</span></p>
+            <div class="pc-prod">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-vision"/></svg>
+              <span class="pc-ptext"><span class="pc-name"><small>iFactiS</small>Vision</span><span class="pc-role" data-i18n="pr.vision.cat">カメラによる<wbr>見守り</span></span>
+            </div>
+            <p class="pc-desc" data-i18n="pc.vision.desc">カメラで作業を見守り、検査抜けなどの異常に、その場で気づけるようにします。</p>
+            <p class="pc-ai"><b data-i18n="pc.aiLabel">AIの使いどころ</b><span data-i18n="pc.vision.ai">カメラの映像から、検査の抜けを見つけて知らせます</span><span class="tbd" data-i18n="tbd.checking">確認中</span></p>
+            <span class="pc-more"><span data-i18n="link.productSite2">製品サイトを見る</span><svg class="icon"><use href="#i-ext"/></svg></span>
+          </a>
+        </li>
+        <li>
+          <a class="pcard" href="https://lp.ifactis.com/knowledge/20260911/" target="_blank" rel="noopener" data-track="pcard_knowledge">
+            <p class="pc-problem"><span class="pc-q" data-i18n="pc.q">こんな課題に</span><span data-i18n="pc.knowledge.problem">「あの人しか知らない」情報が、探しても見つからない</span></p>
+            <div class="pc-prod">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-knowledge"/></svg>
+              <span class="pc-ptext"><span class="pc-name"><small>iFactiS</small>Knowledge</span><span class="pc-role" data-i18n="pr.knowledge.cat">ナレッジ検索</span></span>
+            </div>
+            <p class="pc-desc" data-i18n="pc.knowledge.desc">規格書や報告書、異常時の対応記録から、必要な情報を現場の誰もが探せるようにします。</p>
+            <p class="pc-ai"><b data-i18n="pc.aiLabel">AIの使いどころ</b><span data-i18n="pc.knowledge.ai">ふだんの言葉で質問すると、社内の資料から答えを探します</span><span class="tbd" data-i18n="tbd.checking">確認中</span></p>
+            <span class="pc-more"><span data-i18n="link.productSite2">製品サイトを見る</span><svg class="icon"><use href="#i-ext"/></svg></span>
+          </a>
+        </li>
+        <li>
+          <a class="pcard" href="https://lp.ifactis.com/movex/" target="_blank" rel="noopener" data-track="pcard_movex">
+            <p class="pc-problem"><span class="pc-q" data-i18n="pc.q">こんな課題に</span><span data-i18n="pc.movex.problem">「これ運んで」の往復に、人手を取られている</span></p>
+            <div class="pc-prod">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-movex"/></svg>
+              <span class="pc-ptext"><span class="pc-name"><small>iFactiS</small>MoveX</span><span class="pc-role" data-i18n="pr.movex.cat">自動搬送</span></span>
+            </div>
+            <p class="pc-desc" data-i18n="pc.movex.desc">空容器の供給や完成品の搬送など、工程の間の運搬をロボットに任せられます。</p>
+            <span class="pc-more"><span data-i18n="link.productSite2">製品サイトを見る</span><svg class="icon"><use href="#i-ext"/></svg></span>
+          </a>
+        </li>
+        <li>
+          <a class="pcard" href="https://lp.ifactis.com/labelpro/" target="_blank" rel="noopener" data-track="pcard_labelpro">
+            <p class="pc-problem"><span class="pc-q" data-i18n="pc.q">こんな課題に</span><span data-i18n="pc.labelpro.problem">出荷前のラベルの切り分け・仕分けに、時間がかかる</span></p>
+            <div class="pc-prod">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-labelpro"/></svg>
+              <span class="pc-ptext"><span class="pc-name"><small>iFactiS</small>LabelPro</span><span class="pc-role" data-i18n="pr.labelpro.cat">納入ラベル<wbr>発行</span></span>
+            </div>
+            <p class="pc-desc" data-i18n="pc.labelpro.desc">納入ラベルの発行を効率化し、出荷準備での切り分け・仕分けの手間を減らします。</p>
+            <span class="pc-more"><span data-i18n="link.productSite2">製品サイトを見る</span><svg class="icon"><use href="#i-ext"/></svg></span>
+          </a>
+        </li>
+        <li>
+          <a class="pcard" href="https://lp.ifactis.com/smartpackage/" target="_blank" rel="noopener" data-track="pcard_smartpackage">
+            <p class="pc-problem"><span class="pc-q" data-i18n="pc.q">こんな課題に</span><span data-i18n="pc.smartpackage.problem">「あの通い箱、戻ってきた？」がすぐに分からない</span></p>
+            <div class="pc-prod">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-smartpackage"/></svg>
+              <span class="pc-ptext"><span class="pc-name"><small>iFactiS</small>SmartPackage</span><span class="pc-role" data-i18n="pr.smartpackage.cat">パレット・<wbr>通い箱管理</span></span>
+            </div>
+            <p class="pc-desc" data-i18n="pc.smartpackage.desc">パレットや通い箱の出荷・返却を記録し、生産情報とも紐づけて管理します。</p>
+            <span class="pc-more"><span data-i18n="link.productSite2">製品サイトを見る</span><svg class="icon"><use href="#i-ext"/></svg></span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="ppanel" id="ppanel-stage" role="tabpanel" aria-labelledby="ptab-stage">
+    <!-- 工程でしぼり込み（main.js）。#26 操作説明はこの1文だけ。実際の動き（対象外は薄く表示）に合わせた表現 -->
+    <div class="pfilter" aria-live="polite">
+      <p class="pf-hint"><svg class="icon"><use href="#i-check"/></svg><span data-i18n="products.hint3">工程名を押すと、その工程で使える製品が分かります。</span></p>
+      <p class="pf-status"><span class="pf-text"></span><button type="button" class="pf-reset"><svg class="icon"><use href="#i-x"/></svg><span data-i18n="products.reset">すべて表示</span></button></p>
+    </div>
+
+    <!-- 工程 × 製品のマトリクス（製品名は各製品サイトへのリンク） -->
+    <div class="pm-wrap">
+      <table class="pm" data-anim>
+        <caption class="sr-only" data-i18n="a11y.pm">工程別ソリューション一覧</caption>
+        <thead>
+          <tr>
+          <th scope="col" class="pm-corner"><span data-i18n="pm.corner">製品 ／ 工程</span> <span class="pm-corner-arrow" aria-hidden="true">→</span></th>
+          <th scope="col" data-stage="plan" data-col="plan" style="--i:0"><button type="button" class="pm-col" aria-pressed="false"><span class="pn">01</span><span class="pm-jp" data-i18n="stage.plan">生産計画</span><small>PLAN</small></button><i class="pm-track" aria-hidden="true"></i></th>
+          <th scope="col" data-stage="source" data-col="source" style="--i:1"><button type="button" class="pm-col" aria-pressed="false"><span class="pn">02</span><span class="pm-jp" data-i18n="stage.source">調達</span><small>SOURCE</small></button></th>
+          <th scope="col" data-stage="make" data-col="make" style="--i:2"><button type="button" class="pm-col" aria-pressed="false"><span class="pn">03</span><span class="pm-jp" data-i18n="stage.make">製造</span><small>MAKE</small></button></th>
+          <th scope="col" data-stage="quality" data-col="quality" style="--i:3"><button type="button" class="pm-col" aria-pressed="false"><span class="pn">04</span><span class="pm-jp" data-i18n="stage.quality">品質管理</span><small>QUALITY</small></button></th>
+          <th scope="col" data-stage="maintain" data-col="maintain" style="--i:4"><button type="button" class="pm-col" aria-pressed="false"><span class="pn">05</span><span class="pm-jp" data-i18n="stage.maintain">設備保全</span><small>MAINTAIN</small></button></th>
+          <th scope="col" data-stage="deliver" data-col="deliver" style="--i:5"><button type="button" class="pm-col" aria-pressed="false"><span class="pn">06</span><span class="pm-jp" data-i18n="stage.logistics">物流・出荷</span><small>LOGISTICS</small></button></th>
+          </tr>
+        </thead>
+        <tbody data-stagger>
+        <tr data-stages="plan source make deliver">
+          <th scope="row" class="pm-prod">
+            <a class="pm-plink" href="https://lp.ifactis.com/nexus/" target="_blank" rel="noopener" data-track="product_nexus">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-nexus"/></svg>
+              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>Nexus<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.nexus.cat">生産管理</span></span>
+            </a>
+          </th>
+          <td data-col="plan" data-label="生産計画" data-i18n-attr="data-label:stage.plan"><span class="pm-pill is-main" data-i18n="pm.nexus.plan">受注・<wbr>計画</span></td>
+          <td data-col="source" data-label="調達" data-i18n-attr="data-label:stage.source"><span class="pm-pill is-rel" data-i18n="pm.nexus.source">材料手配</span></td>
+          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-main" data-i18n="pm.nexus.make">進捗・<wbr>実績</span></td>
+          <td data-col="quality"></td>
+          <td data-col="maintain"></td>
+          <td data-col="deliver" data-label="物流・出荷" data-i18n-attr="data-label:stage.logistics"><span class="pm-pill is-rel" data-i18n="pm.nexus.deliver">納品・<wbr>原価</span></td>
+        </tr>
+        <tr data-stages="plan make">
+          <th scope="row" class="pm-prod">
+            <a class="pm-plink" href="https://lp.ifactis.com/worktag/" target="_blank" rel="noopener" data-track="product_worktag">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-worktag"/></svg>
+              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>WorkTag<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.worktag.cat">生産計画・<wbr>作業指示</span></span>
+            </a>
+          </th>
+          <td data-col="plan" data-label="生産計画" data-i18n-attr="data-label:stage.plan"><span class="pm-pill is-main" data-i18n="pm.worktag.plan">生産計画</span></td>
+          <td data-col="source"></td>
+          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-main" data-i18n="pm.worktag.make">作業指示<wbr>タグ</span></td>
+          <td data-col="quality"></td>
+          <td data-col="maintain"></td>
+          <td data-col="deliver"></td>
+        </tr>
+        <tr data-stages="plan make">
+          <th scope="row" class="pm-prod">
+            <a class="pm-plink" href="https://lp.ifactis.com/talentline/" target="_blank" rel="noopener" data-track="product_talentline">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-talentline"/></svg>
+              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>TalentLine<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.talentline.cat">人員配置</span></span>
+            </a>
+          </th>
+          <td data-col="plan" data-label="生産計画" data-i18n-attr="data-label:stage.plan"><span class="pm-pill is-rel" data-i18n="pm.talentline.plan">必要人数</span></td>
+          <td data-col="source"></td>
+          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-main" data-i18n="pm.talentline.make">人員配置</span></td>
+          <td data-col="quality"></td>
+          <td data-col="maintain"></td>
+          <td data-col="deliver"></td>
+        </tr>
+        <tr data-stages="source make">
+          <th scope="row" class="pm-prod">
+            <a class="pm-plink" href="https://lp.ifactis.com/stockcore/" target="_blank" rel="noopener" data-track="product_stockcore">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-stockcore"/></svg>
+              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>StockCore<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.stockcore.cat">材料・<wbr>在庫管理</span></span>
+            </a>
+          </th>
+          <td data-col="plan"></td>
+          <td data-col="source" data-label="調達" data-i18n-attr="data-label:stage.source"><span class="pm-pill is-main" data-i18n="pm.stockcore.source">計量・<wbr>置き場</span></td>
+          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-rel" data-i18n="pm.stockcore.make">使用量・<wbr>歩留まり</span></td>
+          <td data-col="quality"></td>
+          <td data-col="maintain"></td>
+          <td data-col="deliver"></td>
+        </tr>
+        <tr data-stages="make quality">
+          <th scope="row" class="pm-prod">
+            <a class="pm-plink" href="https://lp.ifactis.com/vision/" target="_blank" rel="noopener" data-track="product_vision">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-vision"/></svg>
+              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>Vision<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.vision.cat">カメラによる<wbr>見守り</span></span>
+            </a>
+          </th>
+          <td data-col="plan"></td>
+          <td data-col="source"></td>
+          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-rel" data-i18n="pm.vision.make">作業の<wbr>見守り</span></td>
+          <td data-col="quality" data-label="品質管理" data-i18n-attr="data-label:stage.quality"><span class="pm-pill is-main" data-i18n="pm.vision.quality">検査抜けの<wbr>検知</span></td>
+          <td data-col="maintain"></td>
+          <td data-col="deliver"></td>
+        </tr>
+        <tr data-stages="quality maintain">
+          <th scope="row" class="pm-prod">
+            <a class="pm-plink" href="https://lp.ifactis.com/knowledge/20260911/" target="_blank" rel="noopener" data-track="product_knowledge">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-knowledge"/></svg>
+              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>Knowledge<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.knowledge.cat">ナレッジ検索</span></span>
+            </a>
+          </th>
+          <td data-col="plan"></td>
+          <td data-col="source"></td>
+          <td data-col="make"></td>
+          <td data-col="quality" data-label="品質管理" data-i18n-attr="data-label:stage.quality"><span class="pm-pill is-rel" data-i18n="pm.knowledge.quality">規格・<wbr>報告書</span></td>
+          <td data-col="maintain" data-label="設備保全" data-i18n-attr="data-label:stage.maintain"><span class="pm-pill is-main" data-i18n="pm.knowledge.maintain">異常時の<wbr>初動</span></td>
+          <td data-col="deliver"></td>
+        </tr>
+        <tr data-stages="make deliver">
+          <th scope="row" class="pm-prod">
+            <a class="pm-plink" href="https://lp.ifactis.com/movex/" target="_blank" rel="noopener" data-track="product_movex">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-movex"/></svg>
+              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>MoveX<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.movex.cat">自動搬送</span></span>
+            </a>
+          </th>
+          <td data-col="plan"></td>
+          <td data-col="source"></td>
+          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-rel" data-i18n="pm.movex.make">空容器の<wbr>供給</span></td>
+          <td data-col="quality"></td>
+          <td data-col="maintain"></td>
+          <td data-col="deliver" data-label="物流・出荷" data-i18n-attr="data-label:stage.logistics"><span class="pm-pill is-main" data-i18n="pm.movex.deliver">完成品の<wbr>搬送</span></td>
+        </tr>
+        <tr data-stages="deliver">
+          <th scope="row" class="pm-prod">
+            <a class="pm-plink" href="https://lp.ifactis.com/labelpro/" target="_blank" rel="noopener" data-track="product_labelpro">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-labelpro"/></svg>
+              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>LabelPro<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.labelpro.cat">納入ラベル<wbr>発行</span></span>
+            </a>
+          </th>
+          <td data-col="plan"></td>
+          <td data-col="source"></td>
+          <td data-col="make"></td>
+          <td data-col="quality"></td>
+          <td data-col="maintain"></td>
+          <td data-col="deliver" data-label="物流・出荷" data-i18n-attr="data-label:stage.logistics"><span class="pm-pill is-main" data-i18n="pm.labelpro.deliver">納入ラベル<wbr>発行</span></td>
+        </tr>
+        <tr data-stages="make deliver">
+          <th scope="row" class="pm-prod">
+            <a class="pm-plink" href="https://lp.ifactis.com/smartpackage/" target="_blank" rel="noopener" data-track="product_smartpackage">
+              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-smartpackage"/></svg>
+              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>SmartPackage<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.smartpackage.cat">パレット・<wbr>通い箱管理</span></span>
+            </a>
+          </th>
+          <td data-col="plan"></td>
+          <td data-col="source"></td>
+          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-rel" data-i18n="pm.smartpackage.make">生産情報と<wbr>紐づけ</span></td>
+          <td data-col="quality"></td>
+          <td data-col="maintain"></td>
+          <td data-col="deliver" data-label="物流・出荷" data-i18n-attr="data-label:stage.logistics"><span class="pm-pill is-main" data-i18n="pm.smartpackage.deliver">出荷・<wbr>返却の記録</span></td>
+        </tr>
+        <tr class="pm-consult" data-stages="plan source make quality maintain deliver">
+          <th scope="row" class="pm-prod">
+            <span class="pm-thumb pm-thumb--icon pm-thumb--consult"><svg class="icon"><use href="#i-chat"/></svg></span>
+            <span class="pm-ptext"><span class="pm-pname pm-pname--jp" data-i18n="p4.name">個別のご相談</span><span class="pm-pcat" data-i18n="pm.consult.sub">どの製品が<wbr>合うか<wbr>分からない方へ</span></span>
+          </th>
+          <td colspan="6" class="pm-span">
+            <div class="pm-span-inner">
+              <span class="pm-pill is-all" data-i18n="pm.all">全工程を横断</span>
+              <p data-i18n="pm.consult.text">現場の状況を伺い、工程をまたいだ課題の進め方を一緒に考えます。まだ整理できていない困りごとも大歓迎です。</p>
+              <a class="btn btn-red btn-sm" href="#contact" data-track="product_consult"><span data-i18n="cta.talk">相談する</span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+            </div>
+          </td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <ul class="pm-legend">
+      <li><i class="lg lg-main"></i><span data-i18n="pm.lgMain">主な活用工程</span></li>
+      <li><i class="lg lg-rel"></i><span data-i18n="pm.lgRel">関連する工程</span></li>
+      <li><i class="lg lg-all"></i><span data-i18n="pm.all">全工程を横断</span></li>
+    </ul>
+    </div>
+
+    <!-- #4 資料請求（即時ダウンロードが確定するまでは「請求」の表現） -->
+    <div class="material-row reveal">
+      <span class="material-icon" aria-hidden="true"><svg class="icon"><use href="#i-book"/></svg></span>
+      <div class="material-text">
+        <p class="material-title" data-i18n="material.title">製品の概要を、資料でまとめて確認したい方へ</p>
+        <p data-i18n="material.text">社内でのご検討用に、iFactiSのサービス資料をお送りします。</p>
+      </div>
+      <a class="btn btn-outline" href="#contact-material" data-track="products_material"><span data-i18n="cta.material">サービス資料を請求する</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     Cases
+     ====================================================================== -->
+<section class="sec sec-soft" id="cases" aria-labelledby="cases-title">
+  <div class="container">
+    <div class="sec-head-row reveal">
+      <div>
+        <p class="eyebrow"><span class="eb-jp">導入事例</span><span class="eb-en">Case Studies</span></p>
+        <h2 class="sec-title" id="cases-title" data-i18n="cases.title">現場で、使われています。</h2>
+      </div>
+      <p class="sec-lead" data-i18n="cases.lead">まずは、私たち自身の工場から。国内外の量産現場で、iFactiSは日々の仕事を支えています。</p>
+    </div>
+
+    <!-- #7 事例の構成：課題 → 取り組み → 効果 → 現場の声。数値・コメントは掲載許可の確認後に掲載（架空の数値・コメントは載せない） -->
+    <article class="case-feature reveal">
+      <figure class="ph case-photo">
+        <div class="ph-empty"><svg class="icon"><use href="#i-camera"/></svg>一井グループ 検査工程の写真<br>（撮影予定）</div>
+        <img src="assets/img/case-ichii.jpg" alt="工場で作業する作業者" data-i18n-attr="alt:alt.case" onerror="this.remove()">
+        <figcaption class="ph-cap" data-i18n="ph.caption">イメージ写真</figcaption>
+      </figure>
+      <div class="case-body">
+        <div class="case-meta">
+          <span class="badge badge-blue">Vision</span>
+          <span class="badge badge-soft" data-i18n="badge.quality">品質・検査</span>
+          <span class="badge badge-line" data-i18n="badge.jpvn">日本・ベトナム</span>
+        </div>
+        <p class="case-company" data-i18n="case.company">一井グループ｜自動車部品製造（プレス・溶接）</p>
+        <h3 data-i18n="case.title">ベテラン検査員の“目”を基準化。<br class="br-pc">外国人作業者も、同じ基準で検査できるように。</h3>
+        <dl class="case-facts">
+          <div><dt data-i18n="case.f.industry">業種</dt><dd data-i18n="case.f.industryV">自動車部品製造</dd></div>
+          <div><dt data-i18n="case.f.site">拠点</dt><dd data-i18n="badge.jpvn">日本・ベトナム</dd></div>
+          <div><dt data-i18n="case.f.product">導入製品</dt><dd>Vision</dd></div>
+          <div><dt data-i18n="case.f.stage">対象工程</dt><dd data-i18n="case.f.stageV">品質管理（検査）</dd></div>
+        </dl>
+        <ol class="case-steps">
+          <li><b data-i18n="case.s.issue">課題</b><p data-i18n="case.before">判定が人によってばらつき、最終判断は一部のベテラン頼み。教育もOJT任せだった。</p></li>
+          <li><b data-i18n="case.s.action">取り組み</b><p data-i18n="case.action">ベテラン検査員の「見るポイント」を、見本写真と判断基準にまとめ、作業者の母国語で表示。</p></li>
+          <li class="is-result"><b data-i18n="case.s.result">効果</b><p data-i18n="case.after">誰が検査しても判定がそろい、教える側の負担も軽くなった。</p>
+            <p class="case-pending"><span class="tbd" data-i18n="tbd.checking">確認中</span><span data-i18n="case.resultPending">数値で示せる効果（期間・比較条件つき）は、確認でき次第掲載します。</span></p></li>
+          <li><b data-i18n="case.s.voice">現場の声</b>
+            <p class="case-pending"><span class="tbd" data-i18n="tbd.checking">確認中</span><span data-i18n="case.voicePending">ご担当者のコメントは、掲載の許可をいただいてから掲載します。</span></p></li>
+        </ol>
+        <div class="case-foot">
+          <a class="link-arrow" href="#contact" data-track="case_ichii"><span data-i18n="link.caseConsult">この事例について相談する</span><svg class="icon"><use href="#i-arrow"/></svg></a>
+          <!-- マスコット：成果に太鼓判 -->
+          <div class="mascot mascot--thumbs" aria-hidden="true" data-anim>
+            <picture><source srcset="assets/img/mascot/mascot-thumbsup.webp" type="image/webp"><img src="assets/img/mascot/mascot-thumbsup.png" alt="" width="357" height="440" loading="lazy" decoding="async"></picture>
+            <p class="mascot-bubble tail-r" data-i18n="mascot.thumbs">現場で、役立っています！</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 掲載イメージ（架空の企業）。掲載許可を得た事例が揃ったら差し替え。リンク先がないためカードはリンクにしない -->
+    <div class="case-list">
+      <article class="case-card is-sample reveal">
+        <figure class="ph">
+          <div class="ph-empty"><svg class="icon"><use href="#i-camera"/></svg>導入先の写真</div>
+          <img src="assets/img/case-a.jpg" alt="" onerror="this.remove()">
+          <figcaption class="ph-cap ph-cap--sample" data-i18n="case.sample">掲載イメージ</figcaption>
+        </figure>
+        <div class="case-card-body">
+          <div class="case-meta"><span class="badge badge-blue">Nexus</span><span class="badge badge-line" data-i18n="badge.id">インドネシア</span></div>
+          <p class="case-company" data-i18n="caseA.company">金属加工メーカー A社</p>
+          <h3 data-i18n="caseA.title">紙の日報をやめて、入力を増やさずに生産実績を見える化。</h3>
+          <dl class="case-mini">
+            <div><dt data-i18n="case.s.issue">課題</dt><dd data-i18n="caseA.issue">日報の集計に毎日時間がかかる</dd></div>
+            <div><dt data-i18n="case.s.result">効果</dt><dd data-i18n="caseA.result">実績をその日のうちに確認</dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="case-card is-sample reveal">
+        <figure class="ph">
+          <div class="ph-empty"><svg class="icon"><use href="#i-camera"/></svg>導入先の写真</div>
+          <img src="assets/img/case-b.jpg" alt="" onerror="this.remove()">
+          <figcaption class="ph-cap ph-cap--sample" data-i18n="case.sample">掲載イメージ</figcaption>
+        </figure>
+        <div class="case-card-body">
+          <div class="case-meta"><span class="badge badge-blue">Vision</span><span class="badge badge-line" data-i18n="badge.jp">日本</span></div>
+          <p class="case-company" data-i18n="caseB.company">樹脂成形メーカー B社</p>
+          <h3 data-i18n="caseB.title">検査基準を写真で共有し、拠点間の判定のばらつきを解消。</h3>
+          <dl class="case-mini">
+            <div><dt data-i18n="case.s.issue">課題</dt><dd data-i18n="caseB.issue">拠点ごとに合否の判断が違う</dd></div>
+            <div><dt data-i18n="case.s.result">効果</dt><dd data-i18n="caseB.result">同じ見本で判定をそろえる</dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="case-card is-sample reveal">
+        <figure class="ph">
+          <div class="ph-empty"><svg class="icon"><use href="#i-camera"/></svg>導入先の写真</div>
+          <img src="assets/img/case-c.jpg" alt="" onerror="this.remove()">
+          <figcaption class="ph-cap ph-cap--sample" data-i18n="case.sample">掲載イメージ</figcaption>
+        </figure>
+        <div class="case-card-body">
+          <div class="case-meta"><span class="badge badge-soft" data-i18n="badge.consult">個別相談</span><span class="badge badge-line" data-i18n="badge.vn">ベトナム</span></div>
+          <p class="case-company" data-i18n="caseC.company">電子部品メーカー C社</p>
+          <h3 data-i18n="caseC.title">作業手順をベトナム語で。新人が独り立ちするまでを短く。</h3>
+          <dl class="case-mini">
+            <div><dt data-i18n="case.s.issue">課題</dt><dd data-i18n="caseC.issue">手順の説明が口頭だけ</dd></div>
+            <div><dt data-i18n="case.s.result">効果</dt><dd data-i18n="caseC.result">母国語の手順書で自習できる</dd></div>
+          </dl>
+        </div>
+      </article>
+    </div>
+    <div class="cases-foot">
+      <p class="note" data-i18n="cases.note2">※A社・B社・C社は、掲載レイアウトを確認するための架空のサンプルです。掲載の許可をいただいた事例に差し替えます。</p>
+      <a class="link-arrow" href="#contact" data-track="cases_consult"><span data-i18n="link.casesConsult">自社に近い事例を聞いてみる</span><svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
   </div>
 </section>
 
@@ -306,7 +766,7 @@
   <div class="container">
     <div class="sec-head-row reveal">
       <div>
-        <p class="eyebrow">Our Approach<span class="jp">iFactiSの考え方</span></p>
+        <p class="eyebrow"><span class="eb-jp">iFactiSの考え方</span><span class="eb-en">Our Approach</span></p>
         <h2 class="sec-title" id="about-title" data-i18n="about.title">職人の「勘どころ」を、<br>みんなの「判断基準」へ。</h2>
       </div>
       <p class="sec-lead" data-i18n="about.lead">iFactiSは、ベテランの経験や勘を否定しません。「どこを見て、何を基準に判断しているのか」を丁寧に聞き出し、手順・判断基準・異常処置として、誰でも使える形に整えます。</p>
@@ -371,7 +831,7 @@
         <p class="kw-word">職人<small data-i18n="kw.2.suffix">と</small></p>
         <h3 data-i18n="kw.2.title">ベテランの知恵を、<br>会社の財産に。</h3>
         <p class="kw-text" data-i18n="kw.2.text">職人の勘を「古い」とは言いません。その判断を言葉と写真にして残し、若手・新人・外国人作業者へとつないでいきます。</p>
-        <p class="kw-quote"><small data-i18n="kw.2.qlabel">ベテランの方に、私たちが聞くこと</small><span data-i18n="kw.2.q">「その判断は、どこを見て、何を基準にしていますか？」</span></p>
+        <p class="kw-quote"><small data-i18n="kw.2.qlabel">ベテランの方に、私たちが聞くこと</small><span data-i18n="kw.2.q">「その判断は、どこを見て、<wbr>何を基準に<wbr>していますか？」</span></p>
       </article>
       <article class="kw reveal">
         <p class="kw-no">03</p>
@@ -387,11 +847,11 @@
 <!-- ======================================================================
      Origin（製造業から生まれた）
      ====================================================================== -->
-<section class="sec origin" aria-labelledby="origin-title">
+<section class="sec origin" id="origin" aria-labelledby="origin-title">
   <div class="container">
     <div class="origin-grid">
       <div class="origin-text reveal">
-        <p class="eyebrow">Born in the Factory<span class="jp">製造業から生まれた理由</span></p>
+        <p class="eyebrow"><span class="eb-jp">製造業から生まれた理由</span><span class="eb-en">Born in the Factory</span></p>
         <h2 class="sec-title" id="origin-title" data-i18n="origin.title">私たちはIT企業ではなく、<br>毎日ものをつくる<br class="br-sp"><span class="u">製造業</span>です。</h2>
         <p data-i18n="origin.p1">iFactiSを生んだのは、自動車部品の量産を手がける<strong>一井グループ</strong>。プレス板金、溶接、金型・治具の製作から量産立ち上げまで、品質と納期に向き合い続けてきた現場です。</p>
         <p data-i18n="origin.p2">人手不足も、技能伝承も、外国人作業者の教育も、すべて自分たちの課題でした。だからiFactiSは、<strong>自分たちの工場で困り、試し、磨いてから</strong>お届けしています。</p>
@@ -435,350 +895,6 @@
 </section>
 
 <!-- ======================================================================
-     Products
-     ====================================================================== -->
-<section class="sec" id="products" aria-labelledby="products-title">
-  <div class="container">
-    <div class="pm-head">
-      <div class="pm-head-text reveal">
-        <p class="eyebrow">Solutions by Process<span class="jp">工程別ソリューション</span></p>
-        <h2 class="sec-title" id="products-title" data-i18n="products.title">工程ごとに、<br>ちょうどいい道具を。</h2>
-        <p class="sec-lead" data-i18n="products.lead2">製造の各工程で、どのサービスが役立つかを一覧で確認できます。すべてを一度に変える必要はありません。いちばん困っている工程から、小さく始められます。</p>
-      </div>
-      <!-- マスコット：工程をご案内 -->
-      <div class="mascot mascot--guide" aria-hidden="true" data-anim>
-        <picture><source srcset="assets/img/mascot/mascot-guide.webp" type="image/webp"><img src="assets/img/mascot/mascot-guide.png" alt="" width="388" height="440" loading="lazy" decoding="async"></picture>
-        <p class="mascot-bubble tail-r" data-i18n="mascot.guide2">工程ごとに、役立つサービスを<br>ご案内します！</p>
-      </div>
-    </div>
-
-    <!-- 工程でしぼり込み（main.js） -->
-    <div class="pfilter" aria-live="polite">
-      <p class="pf-hint"><svg class="icon"><use href="#i-check"/></svg><span data-i18n="products.hint2">工程名を押すと、その工程で使える製品にしぼり込めます。</span></p>
-      <p class="pf-status"><span class="pf-text"></span><button type="button" class="pf-reset"><svg class="icon"><use href="#i-x"/></svg><span data-i18n="products.reset">すべて表示</span></button></p>
-    </div>
-
-    <!-- 工程 × 製品のマトリクス（製品名は各製品サイトへのリンク） -->
-    <div class="pm-wrap">
-      <table class="pm" data-anim>
-        <caption class="sr-only" data-i18n="a11y.pm">工程別ソリューション一覧</caption>
-        <thead>
-          <tr>
-          <th scope="col" class="pm-corner">PRODUCT <span>/</span> STAGE <span class="pm-corner-arrow">→</span></th>
-          <th scope="col" data-stage="plan" data-col="plan" style="--i:0"><button type="button" class="pm-col" aria-pressed="false"><span class="pn">01</span><span class="pm-jp" data-i18n="stage.plan">生産計画</span><small>PLAN</small></button><i class="pm-track" aria-hidden="true"></i></th>
-          <th scope="col" data-stage="source" data-col="source" style="--i:1"><button type="button" class="pm-col" aria-pressed="false"><span class="pn">02</span><span class="pm-jp" data-i18n="stage.source">調達</span><small>SOURCE</small></button></th>
-          <th scope="col" data-stage="make" data-col="make" style="--i:2"><button type="button" class="pm-col" aria-pressed="false"><span class="pn">03</span><span class="pm-jp" data-i18n="stage.make">製造</span><small>MAKE</small></button></th>
-          <th scope="col" data-stage="quality" data-col="quality" style="--i:3"><button type="button" class="pm-col" aria-pressed="false"><span class="pn">04</span><span class="pm-jp" data-i18n="stage.quality">品質管理</span><small>QUALITY</small></button></th>
-          <th scope="col" data-stage="maintain" data-col="maintain" style="--i:4"><button type="button" class="pm-col" aria-pressed="false"><span class="pn">05</span><span class="pm-jp" data-i18n="stage.maintain">設備保全</span><small>MAINTAIN</small></button></th>
-          <th scope="col" data-stage="deliver" data-col="deliver" style="--i:5"><button type="button" class="pm-col" aria-pressed="false"><span class="pn">06</span><span class="pm-jp" data-i18n="stage.logistics">物流・出荷</span><small>LOGISTICS</small></button></th>
-          </tr>
-        </thead>
-        <tbody data-stagger>
-        <tr data-stages="plan source make deliver">
-          <th scope="row" class="pm-prod">
-            <a class="pm-plink" href="https://lp.ifactis.com/nexus/" target="_blank" rel="noopener" data-track="product_nexus">
-              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-nexus"/></svg>
-              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>Nexus<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.nexus.cat">生産管理</span></span>
-            </a>
-          </th>
-          <td data-col="plan" data-label="生産計画" data-i18n-attr="data-label:stage.plan"><span class="pm-pill is-main" data-i18n="pm.nexus.plan">受注・計画</span></td>
-          <td data-col="source" data-label="調達" data-i18n-attr="data-label:stage.source"><span class="pm-pill is-rel" data-i18n="pm.nexus.source">材料手配</span></td>
-          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-main" data-i18n="pm.nexus.make">進捗・実績</span></td>
-          <td data-col="quality"></td>
-          <td data-col="maintain"></td>
-          <td data-col="deliver" data-label="物流・出荷" data-i18n-attr="data-label:stage.logistics"><span class="pm-pill is-rel" data-i18n="pm.nexus.deliver">納品・原価</span></td>
-        </tr>
-        <tr data-stages="plan make">
-          <th scope="row" class="pm-prod">
-            <a class="pm-plink" href="https://lp.ifactis.com/worktag/" target="_blank" rel="noopener" data-track="product_worktag">
-              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-worktag"/></svg>
-              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>WorkTag<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.worktag.cat">生産計画・作業指示</span></span>
-            </a>
-          </th>
-          <td data-col="plan" data-label="生産計画" data-i18n-attr="data-label:stage.plan"><span class="pm-pill is-main" data-i18n="pm.worktag.plan">生産計画</span></td>
-          <td data-col="source"></td>
-          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-main" data-i18n="pm.worktag.make">作業指示タグ</span></td>
-          <td data-col="quality"></td>
-          <td data-col="maintain"></td>
-          <td data-col="deliver"></td>
-        </tr>
-        <tr data-stages="plan make">
-          <th scope="row" class="pm-prod">
-            <a class="pm-plink" href="https://lp.ifactis.com/talentline/" target="_blank" rel="noopener" data-track="product_talentline">
-              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-talentline"/></svg>
-              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>TalentLine<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.talentline.cat">人員配置</span></span>
-            </a>
-          </th>
-          <td data-col="plan" data-label="生産計画" data-i18n-attr="data-label:stage.plan"><span class="pm-pill is-rel" data-i18n="pm.talentline.plan">必要人数</span></td>
-          <td data-col="source"></td>
-          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-main" data-i18n="pm.talentline.make">人員配置</span></td>
-          <td data-col="quality"></td>
-          <td data-col="maintain"></td>
-          <td data-col="deliver"></td>
-        </tr>
-        <tr data-stages="source make">
-          <th scope="row" class="pm-prod">
-            <a class="pm-plink" href="https://lp.ifactis.com/stockcore/" target="_blank" rel="noopener" data-track="product_stockcore">
-              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-stockcore"/></svg>
-              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>StockCore<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.stockcore.cat">材料・在庫管理</span></span>
-            </a>
-          </th>
-          <td data-col="plan"></td>
-          <td data-col="source" data-label="調達" data-i18n-attr="data-label:stage.source"><span class="pm-pill is-main" data-i18n="pm.stockcore.source">計量・置き場</span></td>
-          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-rel" data-i18n="pm.stockcore.make">使用量・歩留まり</span></td>
-          <td data-col="quality"></td>
-          <td data-col="maintain"></td>
-          <td data-col="deliver"></td>
-        </tr>
-        <tr data-stages="make quality">
-          <th scope="row" class="pm-prod">
-            <a class="pm-plink" href="https://lp.ifactis.com/vision/" target="_blank" rel="noopener" data-track="product_vision">
-              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-vision"/></svg>
-              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>Vision<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.vision.cat">カメラによる見守り</span></span>
-            </a>
-          </th>
-          <td data-col="plan"></td>
-          <td data-col="source"></td>
-          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-rel" data-i18n="pm.vision.make">作業の見守り</span></td>
-          <td data-col="quality" data-label="品質管理" data-i18n-attr="data-label:stage.quality"><span class="pm-pill is-main" data-i18n="pm.vision.quality">検査抜けの検知</span></td>
-          <td data-col="maintain"></td>
-          <td data-col="deliver"></td>
-        </tr>
-        <tr data-stages="quality maintain">
-          <th scope="row" class="pm-prod">
-            <a class="pm-plink" href="https://lp.ifactis.com/knowledge/20260911/" target="_blank" rel="noopener" data-track="product_knowledge">
-              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-knowledge"/></svg>
-              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>Knowledge<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.knowledge.cat">ナレッジ検索</span></span>
-            </a>
-          </th>
-          <td data-col="plan"></td>
-          <td data-col="source"></td>
-          <td data-col="make"></td>
-          <td data-col="quality" data-label="品質管理" data-i18n-attr="data-label:stage.quality"><span class="pm-pill is-rel" data-i18n="pm.knowledge.quality">規格・報告書</span></td>
-          <td data-col="maintain" data-label="設備保全" data-i18n-attr="data-label:stage.maintain"><span class="pm-pill is-main" data-i18n="pm.knowledge.maintain">異常時の初動</span></td>
-          <td data-col="deliver"></td>
-        </tr>
-        <tr data-stages="make deliver">
-          <th scope="row" class="pm-prod">
-            <a class="pm-plink" href="https://lp.ifactis.com/movex/" target="_blank" rel="noopener" data-track="product_movex">
-              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-movex"/></svg>
-              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>MoveX<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.movex.cat">自動搬送</span></span>
-            </a>
-          </th>
-          <td data-col="plan"></td>
-          <td data-col="source"></td>
-          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-rel" data-i18n="pm.movex.make">空容器の供給</span></td>
-          <td data-col="quality"></td>
-          <td data-col="maintain"></td>
-          <td data-col="deliver" data-label="物流・出荷" data-i18n-attr="data-label:stage.logistics"><span class="pm-pill is-main" data-i18n="pm.movex.deliver">完成品の搬送</span></td>
-        </tr>
-        <tr data-stages="deliver">
-          <th scope="row" class="pm-prod">
-            <a class="pm-plink" href="https://lp.ifactis.com/labelpro/" target="_blank" rel="noopener" data-track="product_labelpro">
-              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-labelpro"/></svg>
-              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>LabelPro<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.labelpro.cat">納入ラベル発行</span></span>
-            </a>
-          </th>
-          <td data-col="plan"></td>
-          <td data-col="source"></td>
-          <td data-col="make"></td>
-          <td data-col="quality"></td>
-          <td data-col="maintain"></td>
-          <td data-col="deliver" data-label="物流・出荷" data-i18n-attr="data-label:stage.logistics"><span class="pm-pill is-main" data-i18n="pm.labelpro.deliver">納入ラベル発行</span></td>
-        </tr>
-        <tr data-stages="make deliver">
-          <th scope="row" class="pm-prod">
-            <a class="pm-plink" href="https://lp.ifactis.com/smartpackage/" target="_blank" rel="noopener" data-track="product_smartpackage">
-              <svg class="pm-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#pl-smartpackage"/></svg>
-              <span class="pm-ptext"><span class="pm-pname"><small>iFactiS</small>SmartPackage<svg class="icon"><use href="#i-ext"/></svg></span><span class="pm-pcat" data-i18n="pr.smartpackage.cat">パレット・通い箱管理</span></span>
-            </a>
-          </th>
-          <td data-col="plan"></td>
-          <td data-col="source"></td>
-          <td data-col="make" data-label="製造" data-i18n-attr="data-label:stage.make"><span class="pm-pill is-rel" data-i18n="pm.smartpackage.make">生産情報と紐づけ</span></td>
-          <td data-col="quality"></td>
-          <td data-col="maintain"></td>
-          <td data-col="deliver" data-label="物流・出荷" data-i18n-attr="data-label:stage.logistics"><span class="pm-pill is-main" data-i18n="pm.smartpackage.deliver">出荷・返却の記録</span></td>
-        </tr>
-        <tr class="pm-consult" data-stages="plan source make quality maintain deliver">
-          <th scope="row" class="pm-prod">
-            <span class="pm-thumb pm-thumb--icon pm-thumb--consult"><svg class="icon"><use href="#i-chat"/></svg></span>
-            <span class="pm-ptext"><span class="pm-pname pm-pname--jp" data-i18n="p4.name">個別のご相談</span><span class="pm-pcat" data-i18n="pm.consult.sub">どの製品が合うか分からない方へ</span></span>
-          </th>
-          <td colspan="6" class="pm-span">
-            <div class="pm-span-inner">
-              <span class="pm-pill is-all" data-i18n="pm.all">全工程を横断</span>
-              <p data-i18n="pm.consult.text">現場の状況を伺い、工程をまたいだ課題の進め方を一緒に考えます。まだ整理できていない困りごとも大歓迎です。</p>
-              <a class="btn btn-red btn-sm" href="#contact" data-track="product_consult"><span data-i18n="cta.talk">相談する</span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
-            </div>
-          </td>
-        </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <ul class="pm-legend">
-      <li><i class="lg lg-main"></i><span data-i18n="pm.lgMain">主な活用工程</span></li>
-      <li><i class="lg lg-rel"></i><span data-i18n="pm.lgRel">関連する工程</span></li>
-      <li><i class="lg lg-all"></i><span data-i18n="pm.all">全工程を横断</span></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ======================================================================
-     Cases
-     ====================================================================== -->
-<section class="sec sec-soft" id="cases" aria-labelledby="cases-title">
-  <div class="container">
-    <div class="sec-head-row reveal">
-      <div>
-        <p class="eyebrow">Case Studies<span class="jp">導入事例</span></p>
-        <h2 class="sec-title" id="cases-title" data-i18n="cases.title">現場で、使われています。</h2>
-      </div>
-      <p class="sec-lead" data-i18n="cases.lead">まずは、私たち自身の工場から。国内外の量産現場で、iFactiSは日々の仕事を支えています。</p>
-    </div>
-
-    <article class="case-feature reveal">
-      <figure class="ph case-photo">
-        <div class="ph-empty"><svg class="icon"><use href="#i-camera"/></svg>一井グループ 検査工程の写真<br>（撮影予定）</div>
-        <img src="assets/img/case-ichii.jpg" alt="工場で作業する作業者" data-i18n-attr="alt:alt.case" onerror="this.remove()">
-        <figcaption class="ph-cap" data-i18n="ph.caption">イメージ写真</figcaption>
-      </figure>
-      <div class="case-body">
-        <div class="case-meta">
-          <span class="badge badge-blue">Vision</span>
-          <span class="badge badge-soft" data-i18n="badge.quality">品質・検査</span>
-          <span class="badge badge-line" data-i18n="badge.jpvn">日本・ベトナム</span>
-        </div>
-        <p class="case-company" data-i18n="case.company">一井グループ｜自動車部品製造（プレス・溶接）</p>
-        <h3 data-i18n="case.title">ベテラン検査員の“目”を基準化。<br class="br-pc">外国人作業者も、同じ基準で検査できるように。</h3>
-        <div class="ba">
-          <div class="ba-before"><b>BEFORE</b><span data-i18n="case.before">判定が人によってばらつき、最終判断は一部のベテラン頼み。教育もOJT任せだった。</span></div>
-          <div class="ba-after"><b>AFTER</b><span data-i18n="case.after">見本写真と基準を母国語で表示。誰が検査しても判定がそろい、教える側の負担も軽くなった。</span></div>
-        </div>
-        <blockquote class="case-quote"><span data-i18n="case.quote">「“あの人に聞かないと分からない”が、現場から減りました。」</span><cite data-i18n="case.cite">品質保証課 課長（インタビュー内容は仮）</cite></blockquote>
-        <div class="case-foot">
-          <a class="link-arrow" href="#" data-track="case_ichii"><span data-i18n="link.readCase">事例を読む</span><svg class="icon"><use href="#i-arrow"/></svg></a>
-          <!-- マスコット：成果に太鼓判 -->
-          <div class="mascot mascot--thumbs" aria-hidden="true" data-anim>
-            <picture><source srcset="assets/img/mascot/mascot-thumbsup.webp" type="image/webp"><img src="assets/img/mascot/mascot-thumbsup.png" alt="" width="357" height="440" loading="lazy" decoding="async"></picture>
-            <p class="mascot-bubble tail-r" data-i18n="mascot.thumbs">現場で、役立っています！</p>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <div class="case-list">
-      <a class="case-card reveal" href="#" data-track="case_a">
-        <figure class="ph">
-          <div class="ph-empty"><svg class="icon"><use href="#i-camera"/></svg>導入先の写真</div>
-          <img src="assets/img/case-a.jpg" alt="" onerror="this.remove()">
-        </figure>
-        <div class="case-card-body">
-          <div class="case-meta"><span class="badge badge-blue">Nexus</span><span class="badge badge-line" data-i18n="badge.id">インドネシア</span></div>
-          <p class="case-company" data-i18n="caseA.company">金属加工メーカー A社</p>
-          <h4 data-i18n="caseA.title">紙の日報をやめて、入力を増やさずに生産実績を見える化。</h4>
-        </div>
-      </a>
-      <a class="case-card reveal" href="#" data-track="case_b">
-        <figure class="ph">
-          <div class="ph-empty"><svg class="icon"><use href="#i-camera"/></svg>導入先の写真</div>
-          <img src="assets/img/case-b.jpg" alt="" onerror="this.remove()">
-        </figure>
-        <div class="case-card-body">
-          <div class="case-meta"><span class="badge badge-blue">Vision</span><span class="badge badge-line" data-i18n="badge.jp">日本</span></div>
-          <p class="case-company" data-i18n="caseB.company">樹脂成形メーカー B社</p>
-          <h4 data-i18n="caseB.title">検査基準を写真で共有し、拠点間の判定のばらつきを解消。</h4>
-        </div>
-      </a>
-      <a class="case-card reveal" href="#" data-track="case_c">
-        <figure class="ph">
-          <div class="ph-empty"><svg class="icon"><use href="#i-camera"/></svg>導入先の写真</div>
-          <img src="assets/img/case-c.jpg" alt="" onerror="this.remove()">
-        </figure>
-        <div class="case-card-body">
-          <div class="case-meta"><span class="badge badge-soft" data-i18n="badge.consult">個別相談</span><span class="badge badge-line" data-i18n="badge.vn">ベトナム</span></div>
-          <p class="case-company" data-i18n="caseC.company">電子部品メーカー C社</p>
-          <h4 data-i18n="caseC.title">作業手順をベトナム語で。新人が独り立ちするまでを短く。</h4>
-        </div>
-      </a>
-    </div>
-    <div class="cases-foot">
-      <p class="note" data-i18n="cases.note">※一井グループ以外の事例は、デザイン用のサンプルです。</p>
-      <a class="link-arrow" href="#" data-track="cases_all"><span data-i18n="link.allCases">導入事例をすべて見る</span><svg class="icon"><use href="#i-arrow"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- ======================================================================
-     Track record（導入実績・導入企業）
-     ・数値は確定後に差し替え。<b data-count="128">128</b> のように data-count を入れると、画面に入ったときにカウントアップ
-     ・ロゴは掲載許諾を得た企業のものに差し替え：<li class="client"><img src="assets/img/logos/xxx.svg" alt="株式会社〇〇"></li>
-     ====================================================================== -->
-<section class="sec record" id="record" aria-labelledby="record-title">
-  <div class="container">
-    <div class="sec-head-row reveal">
-      <div>
-        <p class="eyebrow">Track Record<span class="jp">導入実績</span></p>
-        <h2 class="sec-title" id="record-title" data-i18n="record.title">現場とともに、<br>積み上げてきた実績。</h2>
-      </div>
-      <p class="sec-lead" data-i18n="record.lead">自社工場での実証から始まり、いまは業種も国も異なる製造現場で使われています。</p>
-    </div>
-
-    <dl class="record-stats reveal">
-      <div class="record-stat">
-        <dt data-i18n="record.s1">累計導入社数</dt>
-        <dd><b>000</b><span data-i18n="record.s1u">社＋</span></dd>
-      </div>
-      <div class="record-stat">
-        <dt data-i18n="record.s2">継続利用率</dt>
-        <dd><b>00.0</b><span data-i18n="record.s2u">％以上</span></dd>
-      </div>
-      <div class="record-stat record-stat--inds">
-        <dt data-i18n="record.s3">対応業界</dt>
-        <dd>
-          <ul class="record-inds">
-            <li data-i18n="ind.auto">自動車部品</li>
-            <li data-i18n="ind.elec">電子部品</li>
-            <li data-i18n="ind.metal">金属加工</li>
-            <li data-i18n="ind.resin">樹脂成形</li>
-            <li data-i18n="ind.food">食品</li>
-            <li data-i18n="ind.chem">化学</li>
-            <li data-i18n="ind.logi">物流</li>
-          </ul>
-        </dd>
-      </div>
-    </dl>
-
-    <div class="record-logos reveal">
-      <div class="record-logos-head">
-        <p data-i18n="record.logos">主な導入企業</p>
-        <span class="note" data-i18n="record.logosNote">※ロゴはデザイン用のダミーです</span>
-      </div>
-      <div class="logo-marquee">
-        <ul class="logo-track">
-          <li class="client"><svg class="client-mark" aria-hidden="true"><use href="#lg-hex"/></svg><span class="client-name">COMPANY A</span></li>
-          <li class="client"><svg class="client-mark" aria-hidden="true"><use href="#lg-ring"/></svg><span class="client-name client-name--title">Company B</span></li>
-          <li class="client"><svg class="client-mark" aria-hidden="true"><use href="#lg-bars"/></svg><span class="client-name client-name--light">COMPANY C</span></li>
-          <li class="client"><svg class="client-mark" aria-hidden="true"><use href="#lg-diamond"/></svg><span class="client-name">COMPANY D</span></li>
-          <li class="client"><svg class="client-mark" aria-hidden="true"><use href="#lg-plus"/></svg><span class="client-name client-name--title">Company E</span></li>
-        </ul>
-      </div>
-      <div class="logo-marquee is-reverse">
-        <ul class="logo-track">
-          <li class="client"><svg class="client-mark" aria-hidden="true"><use href="#lg-tri"/></svg><span class="client-name client-name--light">COMPANY F</span></li>
-          <li class="client"><svg class="client-mark" aria-hidden="true"><use href="#lg-ring"/></svg><span class="client-name">COMPANY G</span></li>
-          <li class="client"><svg class="client-mark" aria-hidden="true"><use href="#lg-hex"/></svg><span class="client-name client-name--title">Company H</span></li>
-          <li class="client"><svg class="client-mark" aria-hidden="true"><use href="#lg-diamond"/></svg><span class="client-name client-name--light">COMPANY I</span></li>
-          <li class="client"><svg class="client-mark" aria-hidden="true"><use href="#lg-bars"/></svg><span class="client-name">COMPANY J</span></li>
-        </ul>
-      </div>
-    </div>
-    <p class="note record-note" data-i18n="record.note">※数値・業界・ロゴはデザイン用の仮表示です。確定後に、掲載許諾を得た内容に差し替えてください。</p>
-  </div>
-</section>
-
-<!-- ======================================================================
      Events & News
      ====================================================================== -->
 <section class="sec" aria-label="イベント情報とニュース" data-i18n-attr="aria-label:a11y.info">
@@ -808,7 +924,7 @@
         <span class="cal"><span class="cal-m">FEB</span><span class="cal-d">18</span><span class="cal-w">THU</span></span>
         <div>
           <div class="event-tags"><span class="badge badge-line" data-i18n="badge.tour">工場見学会</span></div>
-          <h3 data-i18n="ev3.title">一井グループ工場見学会 ── 量産ラインで、iFactiSが使われている様子をご覧いただけます</h3>
+          <h3 data-i18n="ev3.title"><span class="nw">一井グループ工場見学会</span> ── 量産ラインで、iFactiSが使われている様子をご覧いただけます</h3>
           <p class="event-info"><span><svg class="icon"><use href="#i-clock"/></svg><span data-i18n="ev3.time">10:00–12:00</span></span><span><svg class="icon"><use href="#i-pin"/></svg><span data-i18n="ev3.place">一井グループ工場（予定）</span></span></p>
         </div>
       </a>
@@ -830,25 +946,120 @@
 </section>
 
 <!-- ======================================================================
+     Flow（導入の流れ）#5 ステップ・担当・期間は確認中。期間の約束はしない
+     ====================================================================== -->
+<section class="sec sec-soft flow-sec" id="flow" aria-labelledby="flow-title">
+  <div class="container">
+    <div class="sec-head-row reveal">
+      <div>
+        <p class="eyebrow"><span class="eb-jp">導入の流れ</span><span class="eb-en">How It Works</span></p>
+        <h2 class="sec-title" id="flow-title" data-i18n="flow2.title">ご相談から定着まで、<br>現場と一緒に進めます。</h2>
+      </div>
+      <p class="sec-lead" data-i18n="flow2.lead">いきなり全工程を変える必要はありません。いちばん困っている工程で小さく試し、効果を確かめてから広げていきます。</p>
+    </div>
+    <ol class="steps" data-stagger data-anim>
+      <li class="step">
+        <span class="step-icon" aria-hidden="true"><svg class="icon"><use href="#i-chat"/></svg></span>
+        <p class="step-no">STEP 01</p>
+        <h3 class="step-title"><span data-i18n="step.1.title">ご相談</span><span class="step-badge" data-i18n="step.freeBadge">無料</span></h3>
+        <p class="step-text" data-i18n="step.1.text">現場の困りごとを伺います。まだ整理できていない段階でも大丈夫です。</p>
+      </li>
+      <li class="step">
+        <span class="step-icon" aria-hidden="true"><svg class="icon"><use href="#i-eye"/></svg></span>
+        <p class="step-no">STEP 02</p>
+        <h3 class="step-title"><span data-i18n="step.2.title">現場の確認</span></h3>
+        <p class="step-text" data-i18n="step.2.text">工程・帳票・作業の流れを一緒に確認し、どの工程から始めるかをご提案します。</p>
+      </li>
+      <li class="step">
+        <span class="step-icon" aria-hidden="true"><svg class="icon"><use href="#i-tool"/></svg></span>
+        <p class="step-no">STEP 03</p>
+        <h3 class="step-title"><span data-i18n="step.3.title">小さく試す</span></h3>
+        <p class="step-text" data-i18n="step.3.text">対象の工程をしぼって導入し、現場で使いながら調整します。</p>
+      </li>
+      <li class="step">
+        <span class="step-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>
+        <p class="step-no">STEP 04</p>
+        <h3 class="step-title"><span data-i18n="step.4.title">効果を確かめる</span></h3>
+        <p class="step-text" data-i18n="step.4.text">現場の使い勝手と効果を、一緒に振り返ります。</p>
+      </li>
+      <li class="step">
+        <span class="step-icon" aria-hidden="true"><svg class="icon"><use href="#i-loop"/></svg></span>
+        <p class="step-no">STEP 05</p>
+        <h3 class="step-title"><span data-i18n="step.5.title">ほかの工程へ</span></h3>
+        <p class="step-text" data-i18n="step.5.text">効果を確かめたうえで、ほかの工程や拠点へ広げていきます。</p>
+      </li>
+    </ol>
+    <div class="steps-foot">
+      <p class="steps-note"><svg class="icon"><use href="#i-clock"/></svg><span data-i18n="flow2.time">期間の目安は、対象の工程・製品・現場の状況によって異なります。ご相談の際にご案内します。</span></p>
+      <p class="steps-note"><span class="tbd" data-i18n="tbd.checking">確認中</span><span data-i18n="flow2.pending">各ステップの内容・担当・無料の範囲は確認中です。</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     FAQ（導入前のよくある質問）#18 回答は確認中の案。製品ごとの条件は断定しない
+     ====================================================================== -->
+<section class="sec faq-sec" id="faq" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="sec-head-center reveal">
+      <p class="eyebrow"><span class="eb-jp">よくある質問</span><span class="eb-en">FAQ</span></p>
+      <h2 class="sec-title" id="faq-title" data-i18n="faq.title">導入前に、よくいただくご質問</h2>
+    </div>
+    <div class="faq-list reveal">
+      <details class="faq-item">
+        <summary class="faq-q"><span class="faq-mark" aria-hidden="true">Q</span><span data-i18n="faq.1.q">中小規模の工場でも使えますか？</span><svg class="icon faq-chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+        <div class="faq-a"><span class="faq-mark" aria-hidden="true">A</span><p><span class="tbd" data-i18n="tbd.draft">回答案</span><span data-i18n="faq.1.a">はい。一部の工程・部署から小さく始められます。工場の規模や体制に合わせて、進め方をご提案します。</span></p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span class="faq-mark" aria-hidden="true">Q</span><span data-i18n="faq.2.q">今使っているシステムやExcelと連携できますか？</span><svg class="icon faq-chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+        <div class="faq-a"><span class="faq-mark" aria-hidden="true">A</span><p><span class="tbd" data-i18n="tbd.draft">回答案</span><span data-i18n="faq.2.a">連携の可否や方法は、製品と連携先によって異なります。お使いのシステムや帳票を伺ったうえで、ご提案します。</span></p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span class="faq-mark" aria-hidden="true">Q</span><span data-i18n="faq.3.q">どんな機器が必要ですか？</span><svg class="icon faq-chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+        <div class="faq-a"><span class="faq-mark" aria-hidden="true">A</span><p><span class="tbd" data-i18n="tbd.draft">回答案</span><span data-i18n="faq.3.a">製品によって異なります。タブレット・PC・カメラ・プリンターなど、必要な機器は現場の状況を伺ってからご案内します。</span></p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span class="faq-mark" aria-hidden="true">Q</span><span data-i18n="faq.4.q">セキュリティやデータの扱いは大丈夫ですか？</span><svg class="icon faq-chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+        <div class="faq-a"><span class="faq-mark" aria-hidden="true">A</span><p><span class="tbd" data-i18n="tbd.draft">回答案</span><span data-i18n="faq.4.a">データの保管場所・アクセス権限などの対策は、製品や契約の形態ごとにご説明します。</span></p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span class="faq-mark" aria-hidden="true">Q</span><span data-i18n="faq.5.q">海外の工場にも対応していますか？</span><svg class="icon faq-chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+        <div class="faq-a"><span class="faq-mark" aria-hidden="true">A</span><p><span class="tbd" data-i18n="tbd.draft">回答案</span><span data-i18n="faq.5.a">インドネシア・ベトナムなど、海外工場のご相談も承ります。現場画面の表示言語は製品によって異なります。</span></p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span class="faq-mark" aria-hidden="true">Q</span><span data-i18n="faq.6.q">導入後のサポートはありますか？</span><svg class="icon faq-chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+        <div class="faq-a"><span class="faq-mark" aria-hidden="true">A</span><p><span class="tbd" data-i18n="tbd.draft">回答案</span><span data-i18n="faq.6.a">導入後も、現場で使い続けられるよう定着までご支援します。サポートの内容と範囲は、ご契約時にご案内します。</span></p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span class="faq-mark" aria-hidden="true">Q</span><span data-i18n="faq.7.q">一部の工程だけ導入することはできますか？</span><svg class="icon faq-chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+        <div class="faq-a"><span class="faq-mark" aria-hidden="true">A</span><p><span data-i18n="faq.7.a">はい。すべてを一度に変える必要はありません。いちばん困っている工程から、小さく始められます。</span></p></div>
+      </details>
+    </div>
+    <p class="faq-more"><span data-i18n="faq.more">ほかにも気になることがあれば、お気軽にお問い合わせください。</span><a class="link-arrow" href="#contact" data-track="faq_contact"><span data-i18n="cta.contact">お問い合わせ</span><svg class="icon"><use href="#i-arrow"/></svg></a></p>
+  </div>
+</section>
+
+<!-- ======================================================================
      Contact（価格は掲載せず、お問い合わせ導線のみ）
      ====================================================================== -->
 <section class="sec contact grid-paper" id="contact" aria-labelledby="contact-title">
   <div class="container">
     <div class="sec-head-center reveal">
-      <p class="eyebrow">Contact<span class="jp">お問い合わせ</span></p>
+      <p class="eyebrow"><span class="eb-jp">お問い合わせ</span><span class="eb-en">Contact</span></p>
       <h2 class="sec-title" id="contact-title" data-i18n="contact.title">まずは、現場の話を<br>聞かせてください。</h2>
       <p class="sec-lead" data-i18n="contact.lead">「何から手をつければいいか分からない」段階でも大丈夫です。売り込みではなく、現場の状況を伺うところから始めます。</p>
     </div>
 
-    <!-- マスコット：2つの窓口をご紹介 -->
+    <!-- マスコット -->
     <div class="mascot mascot--present" aria-hidden="true" data-anim>
       <picture><source srcset="assets/img/mascot/mascot-present.webp" type="image/webp"><img src="assets/img/mascot/mascot-present.png" alt="" width="474" height="440" loading="lazy" decoding="async"></picture>
-      <p class="mascot-bubble tail-l" data-i18n="mascot.present">どちらからでも、<br>お気軽にどうぞ！</p>
+      <p class="mascot-bubble tail-l" data-i18n="mascot.present2">お気軽に<br>どうぞ！</p>
     </div>
 
-    <div class="contact-grid">
-      <article class="contact-card reveal">
-        <p class="contact-kicker">FOR MANUFACTURERS</p>
+    <!-- #17 製造業のお客様のご相談を主導線に。#4 資料請求は副導線。#16 受付・返信の目安（例。確定後に差し替え） -->
+    <div class="contact-grid contact-grid--main">
+      <article class="contact-card is-primary reveal">
+        <p class="contact-kicker"><span data-i18n="c1.kicker">製造業のお客様へ</span><span class="contact-kicker-en">FOR MANUFACTURERS</span></p>
         <h3 data-i18n="c1.title">業務改善のご相談</h3>
         <p data-i18n="c1.text">人手不足、属人化、教育、品質のばらつき。工程や部署をまたぐお悩みも、まずはそのままお聞かせください。</p>
         <ul class="contact-points">
@@ -857,19 +1068,61 @@
           <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="c1.p3">海外工場（インドネシア・ベトナムなど）もご相談ください</span></li>
         </ul>
         <a class="btn btn-red" href="#" data-track="contact_consult"><span data-i18n="c1.btn">相談フォームへ</span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+        <dl class="contact-info">
+          <div><dt><svg class="icon"><use href="#i-check"/></svg><span data-i18n="ci.ack">受付</span></dt><dd><span data-i18n="ci.ackV">フォーム送信後、受付完了のメールが自動で届きます。</span><span class="tbd" data-i18n="tbd.example">例</span></dd></div>
+          <div><dt><svg class="icon"><use href="#i-chat"/></svg><span data-i18n="ci.reply">ご連絡</span></dt><dd><span data-i18n="ci.replyV">内容を確認し、2営業日以内に担当者からご連絡します。</span><span class="tbd" data-i18n="tbd.example">例</span></dd></div>
+          <div><dt><svg class="icon"><use href="#i-clock"/></svg><span data-i18n="ci.hours">受付時間</span></dt><dd><span data-i18n="ci.hoursV">平日 9:00〜18:00（日本時間）</span><span class="tbd" data-i18n="tbd.example">例</span></dd></div>
+          <div><dt><svg class="icon"><use href="#i-lang"/></svg><span data-i18n="ci.lang">対応言語</span></dt><dd><span data-i18n="ci.langV">日本語・英語</span><span class="tbd" data-i18n="tbd.example">例</span></dd></div>
+        </dl>
+        <a class="link-arrow contact-flow-link" href="#flow" data-track="contact_flow"><span data-i18n="ci.flowLink">ご相談後の流れを見る</span><svg class="icon"><use href="#i-arrow"/></svg></a>
       </article>
 
-      <article class="contact-card is-partner reveal">
-        <p class="contact-kicker">FOR PARTNERS</p>
-        <h3 data-i18n="c2.title">パートナー募集</h3>
-        <p data-i18n="c2.text">販売代理店、システムインテグレーター、コンサルティング会社など、iFactiSを一緒に現場へ届けてくださるパートナーを募集しています。</p>
-        <ul class="contact-points">
-          <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="c2.p1">国内・ASEAN地域での販売／導入支援</span></li>
-          <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="c2.p2">製造業のお客様への共同提案</span></li>
-          <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="c2.p3">導入後の定着までを一緒に支援</span></li>
-        </ul>
-        <a class="btn btn-blue" href="#" data-track="contact_partner"><span data-i18n="c2.btn">パートナー募集について</span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+      <article class="contact-card is-material reveal" id="contact-material">
+        <p class="contact-kicker"><span data-i18n="c3.kicker">検討中の方へ</span><span class="contact-kicker-en">DOCUMENTS</span></p>
+        <h3 data-i18n="c3.title">サービス資料のご請求</h3>
+        <p data-i18n="c3.text">iFactiSの製品・サービスの概要をまとめた資料を、メールでお送りします。</p>
+        <form class="mform" novalidate data-preview-form>
+          <div class="mform-row">
+            <label for="mf-company"><span data-i18n="mf.company">会社名</span><span class="req" data-i18n="mf.req">必須</span></label>
+            <input id="mf-company" name="company" type="text" autocomplete="organization" required>
+          </div>
+          <div class="mform-row">
+            <label for="mf-name"><span data-i18n="mf.name">お名前</span><span class="req" data-i18n="mf.req">必須</span></label>
+            <input id="mf-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="mform-row">
+            <label for="mf-email"><span data-i18n="mf.email">メールアドレス</span><span class="req" data-i18n="mf.req">必須</span></label>
+            <input id="mf-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+          </div>
+          <div class="mform-row">
+            <label for="mf-stage"><span data-i18n="mf.stage">気になる工程</span><span class="opt" data-i18n="mf.opt">任意</span></label>
+            <select id="mf-stage" name="stage">
+              <option value="" data-i18n="mf.stageNone">選択してください</option>
+              <option data-i18n="stage.plan">生産計画</option>
+              <option data-i18n="stage.source">調達</option>
+              <option data-i18n="stage.make">製造</option>
+              <option data-i18n="stage.quality">品質管理</option>
+              <option data-i18n="stage.maintain">設備保全</option>
+              <option data-i18n="stage.logistics">物流・出荷</option>
+              <option data-i18n="mf.stageUnsure">まだ分からない</option>
+            </select>
+          </div>
+          <label class="mform-check"><input type="checkbox" name="agree" required><span><span data-i18n="mf.agree1">「</span><a href="#" data-i18n="f.privacy">プライバシーポリシー</a><span data-i18n="mf.agree2">」に同意する</span></span></label>
+          <button class="btn btn-blue mform-submit" type="submit"><span data-i18n="mf.submit">資料を請求する</span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></button>
+          <p class="mform-msg" role="status" aria-live="polite"></p>
+          <p class="mform-note"><span class="tbd" data-i18n="tbd.preview">プレビュー</span><span data-i18n="mf.note">送信は行われません。資料の内容・送付方法・入力項目は確認中です。</span></p>
+        </form>
       </article>
+    </div>
+
+    <!-- #17 パートナー募集は副導線（控えめに、ただし見つけられるように） -->
+    <div class="partner-row reveal">
+      <p class="contact-kicker"><span data-i18n="c2.kicker">パートナー企業の方へ</span><span class="contact-kicker-en">FOR PARTNERS</span></p>
+      <div class="partner-body">
+        <h3 data-i18n="c2.title">パートナー募集</h3>
+        <p data-i18n="c2.text2">販売代理店、システムインテグレーター、コンサルティング会社など、iFactiSを一緒に現場へ届けてくださるパートナーを募集しています。</p>
+      </div>
+      <a class="link-arrow" href="#" data-track="contact_partner"><span data-i18n="c2.btn">パートナー募集について</span><svg class="icon"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
@@ -887,7 +1140,8 @@
           <img class="logo-img" src="assets/img/logo-ifactis.png" alt="" width="400" height="88">
         </a>
         <p class="tagline" data-i18n="footer.tagline">現場の職人知を、誰でも使える仕組みに。</p>
-        <p data-i18n="footer.operator">運営：一井グループ<br>（運営会社名・所在地は確定後に掲載）</p>
+        <!-- #9 提供元の表記（営業案。正式表記・所在地は確認中） -->
+        <p class="footer-provider"><span data-i18n="footer.provider">開発・提供：株式会社スクーティー<br>（自動車部品メーカー一井のグループ企業）</span><span class="tbd tbd--dark" data-i18n="tbd.checking">確認中</span></p>
         <div class="sns" aria-label="公式SNS" data-i18n-attr="aria-label:a11y.sns">
           <a href="#" aria-label="X（旧Twitter）" data-i18n-attr="aria-label:a11y.x" data-track="sns_x"><svg viewBox="0 0 24 24"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58L16.67 19.2z"/></svg></a>
           <a href="#" aria-label="Facebook" data-track="sns_facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a>
@@ -900,16 +1154,20 @@
         <h4>Site</h4>
         <ul>
           <li><a href="#top" data-i18n="f.home">トップ</a></li>
-          <li><a href="#about" data-i18n="f.about">iFactiSとは</a></li>
+          <li><a href="#products" data-i18n="nav.products">製品・サービス</a></li>
           <li><a href="#cases" data-i18n="f.cases">導入事例</a></li>
-          <li><a href="#news" data-i18n="f.news">ニュース</a></li>
+          <li><a href="#about" data-i18n="f.about">iFactiSとは</a></li>
           <li><a href="#events" data-i18n="f.events">イベント情報</a></li>
+          <li><a href="#news" data-i18n="f.news">ニュース</a></li>
         </ul>
       </nav>
       <nav class="fcol" aria-label="お問い合わせ" data-i18n-attr="aria-label:a11y.contact">
         <h4>Contact</h4>
         <ul>
           <li><a href="#contact" data-i18n="f.consult">業務改善のご相談</a></li>
+          <li><a href="#contact-material" data-i18n="f.material">サービス資料のご請求</a></li>
+          <li><a href="#flow" data-i18n="nav.flow">導入の流れ</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">よくある質問</a></li>
           <li><a href="#contact" data-i18n="f.partner">パートナー募集</a></li>
         </ul>
       </nav>
@@ -957,8 +1215,10 @@
 </footer>
 
 <!-- SP 固定CTA -->
+<!-- #24 ヒーローの相談ボタンが画面外のときに表示（最初の画面で見えない端末では読み込み直後から）。お問い合わせ欄・フッターでは隠す -->
 <div class="sp-cta" aria-hidden="true">
-  <a class="btn btn-red" href="#contact" data-track="sp_fixed_contact" tabindex="-1"><span data-i18n="cta.consult">業務改善を相談する</span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+  <a class="btn btn-red" href="#contact" data-track="sp_fixed_contact" tabindex="-1"><span data-i18n="cta.talk3">相談する</span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+  <a class="btn btn-outline" href="#contact-material" data-track="sp_fixed_material" tabindex="-1"><span data-i18n="cta.material2">資料を請求</span></a>
 </div>
 
 <script src="assets/js/i18n.js" defer></script>

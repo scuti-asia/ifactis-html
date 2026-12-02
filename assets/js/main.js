@@ -6,18 +6,32 @@
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const i18n = window.IFX_I18N || { lang: 'ja', t: (k) => ({ menuOpen: 'メニューを開く', menuClose: 'メニューを閉じる' }[k] || k) };
 
-  /* ---------- Header state / SP fixed CTA ---------- */
+  /* ---------- Header state / SP fixed CTA ----------
+     #24 固定 CTA は「ヒーローの相談ボタンが画面に見えていないとき」に表示する。
+     最初の画面にボタンが収まらない端末では読み込み直後から表示。お問い合わせ欄・フッターが見えている間は隠す */
   const header = $('.site-header');
   const spCta = $('.sp-cta');
+  const heroCta = $('.fv-cta');
+  const seen = new Map(); // 要素 → 画面に入っているか
+  const updateSpCta = () => {
+    if (!spCta) return;
+    const heroVisible = heroCta && seen.has(heroCta) ? seen.get(heroCta) : window.scrollY < 640;
+    const endVisible = [...seen.entries()].some(([el, v]) => v && el !== heroCta);
+    const show = !heroVisible && !endVisible && !document.body.classList.contains('nav-open');
+    spCta.classList.toggle('is-show', show);
+    spCta.setAttribute('aria-hidden', String(!show));
+    $$('a', spCta).forEach((a) => { a.tabIndex = show ? 0 : -1; });
+  };
+  if (spCta && 'IntersectionObserver' in window) {
+    const ioCta = new IntersectionObserver((entries) => {
+      entries.forEach((en) => seen.set(en.target, en.isIntersecting));
+      updateSpCta();
+    });
+    [heroCta, $('#contact'), $('.site-footer')].filter(Boolean).forEach((el) => { seen.set(el, false); ioCta.observe(el); });
+  }
   const onScroll = () => {
-    const y = window.scrollY;
-    header.classList.toggle('is-scrolled', y > 8);
-    if (spCta) {
-      const show = y > 640 && !document.body.classList.contains('nav-open');
-      spCta.classList.toggle('is-show', show);
-      spCta.setAttribute('aria-hidden', String(!show));
-      spCta.querySelector('a').tabIndex = show ? 0 : -1;
-    }
+    header.classList.toggle('is-scrolled', window.scrollY > 8);
+    if (!('IntersectionObserver' in window)) updateSpCta();
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
@@ -29,7 +43,7 @@
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', i18n.t(open ? 'menuClose' : 'menuOpen'));
     $('use', toggle).setAttribute('href', open ? '#i-x' : '#i-menu');
-    onScroll();
+    updateSpCta();
   };
   toggle.addEventListener('click', () => setNav(!document.body.classList.contains('nav-open')));
   $$('.gnav a').forEach((a) => a.addEventListener('click', () => setNav(false)));
@@ -59,6 +73,7 @@
      ・製品の行にホバー／フォーカス → その製品が使われる工程を見出しで点灯
      ・見出しの工程を押す → その工程で使える製品にしぼり込み（もう一度押すか「すべて表示」で解除） */
   const pm = $('.pm');
+  let setFilter = () => {};
   if (pm) {
     const heads = $$('thead th[data-stage]', pm);
     const rows = $$('tbody tr[data-stages]', pm);
@@ -78,7 +93,7 @@
       tr.addEventListener('focusin', () => light(stages));
       tr.addEventListener('focusout', restore);
     });
-    const setFilter = (stage) => {
+    setFilter = (stage) => {
       filterStage = stage;
       let count = 0;
       rows.forEach((tr) => {
@@ -103,6 +118,70 @@
     if (pfilter) $('.pf-reset', pfilter).addEventListener('click', () => setFilter(null));
     document.addEventListener('langchange', () => { if (filterStage) setFilter(filterStage); });
   }
+
+  /* ---------- 製品の探し方タブ（#6）：お悩みから／工程から ----------
+     WAI-ARIA Tabs（矢印キー・Home・End で移動）。JS なしでは両方のパネルを表示 */
+  const tabs = $$('.ptab');
+  const showTab = (tab, focus = false) => {
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+      const panel = document.getElementById(t.getAttribute('aria-controls'));
+      if (panel) { panel.hidden = !on; panel.tabIndex = 0; }
+    });
+    if (focus) tab.focus();
+  };
+  if (tabs.length) {
+    showTab(tabs.find((t) => t.getAttribute('aria-selected') === 'true') || tabs[0]);
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => showTab(t));
+      t.addEventListener('keydown', (e) => {
+        const n = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+        if (n === undefined) return;
+        e.preventDefault();
+        showTab(tabs[(n + tabs.length) % tabs.length], true);
+      });
+    });
+  }
+
+  /* ヒーローの「工程から探す」：工程タブを開き、その工程でしぼり込んでから一覧へ移動 */
+  $$('[data-stage-link]').forEach((a) => a.addEventListener('click', (e) => {
+    const stageTab = $('#ptab-stage');
+    if (stageTab) showTab(stageTab);
+    setFilter(a.dataset.stageLink);
+    const target = $('#products');
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: motionOK ? 'smooth' : 'auto' });
+      history.replaceState(history.state, '', '#products');
+    }
+  }));
+
+  /* ---------- 資料請求フォーム（プレビュー：送信しない） ----------
+     必須項目の確認だけ行い、結果を画面に表示する。本番ではフォームの送信先（HubSpot 等）に置き換える */
+  $$('[data-preview-form]').forEach((form) => {
+    const msg = $('.mform-msg', form);
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const fields = $$('input, select', form).filter((f) => f.required);
+      let firstBad = null;
+      fields.forEach((f) => {
+        const bad = !f.checkValidity();
+        f.setAttribute('aria-invalid', String(bad));
+        if (bad && !firstBad) firstBad = f;
+      });
+      msg.classList.toggle('is-error', !!firstBad);
+      msg.classList.toggle('is-ok', !firstBad);
+      if (firstBad) {
+        msg.textContent = i18n.t('formError');
+        firstBad.focus();
+        return;
+      }
+      msg.textContent = i18n.t('formPreview');
+    });
+    $$('input, select', form).forEach((f) => f.addEventListener('input', () => f.setAttribute('aria-invalid', 'false')));
+  });
 
   /* 旧デザイン（index-v1.html）の工程ライン ↔ 製品カード */
   const processLine = $('.process');

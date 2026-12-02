@@ -1,0 +1,4862 @@
+{
+ "url": "file:///tmp/claude-1000/-home-canh-Code-ifactis-html/3068adf4-5f52-4069-a08e-2a25843e55cf/scratchpad/before-site/index.html?lang=ja",
+ "widths": {
+  "320": {
+   "overflow": 326,
+   "pageHeight": 21366,
+   "small": [
+    {
+     "sel": "span.fv-cap",
+     "fs": 11,
+     "sample": "イメージ写真"
+    },
+    {
+     "sel": "span",
+     "fs": 12,
+     "sample": "製造業がつくった、製造業のためのソリューション"
+    },
+    {
+     "sel": "span.fv-stat-label",
+     "fs": 10.5,
+     "sample": "稼働している国"
+    },
+    {
+     "sel": "span.fv-stat-label",
+     "fs": 10.5,
+     "sample": "現場画面の対応言語"
+    },
+    {
+     "sel": "span.fv-stat-label",
+     "fs": 10.5,
+     "sample": "量産ラインで実証"
+    },
+    {
+     "sel": "span.ticket-label",
+     "fs": 12,
+     "sample": "NEXT EVENT"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "受付中"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "属人化"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "教育の負担"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "情報の分散"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "人のせいになる"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "技能伝承"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "管理の負担"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "写真・動画で、順番どおりに"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "OK・NGの見本を、誰でも同じ目で"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "「止める・呼ぶ・待つ」を迷わず"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "履歴が残り、教え方がそろう"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "sample": "AFTER"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "最初の打ち合わせで、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "ベテランの方に、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "導入前に、必ず確かめること"
+    },
+    {
+     "sel": "figcaption.ph-cap",
+     "fs": 11,
+     "sample": "イメージ写真"
+    },
+    {
+     "sel": "span",
+     "fs": 12,
+     "sample": "工程名を押すと、その工程で使える製品にしぼり込めます。"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "sample": "01"
+    },
+    {
+     "sel": "span.pm-jp",
+     "fs": 12.5,
+     "sample": "生産計画"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "sample": "02"
+    },
+    {
+     "sel": "span.pm-jp",
+     "fs": 12.5,
+     "sample": "調達"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "sample": "03"
+    },
+    {
+     "sel": "span.pm-jp",
+     "fs": 12.5,
+     "sample": "製造"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "sample": "04"
+    },
+    {
+     "sel": "span.pm-jp",
+     "fs": 12.5,
+     "sample": "品質管理"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "sample": "05"
+    },
+    {
+     "sel": "span.pm-jp",
+     "fs": 12.5,
+     "sample": "設備保全"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "sample": "06"
+    },
+    {
+     "sel": "span.pm-jp",
+     "fs": 12.5,
+     "sample": "物流・出荷"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "生産管理"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "受注・計画"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "材料手配"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "進捗・実績"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "納品・原価"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "生産計画・作業指示"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "生産計画"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "作業指示タグ"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "人員配置"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "必要人数"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "人員配置"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "材料・在庫管理"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "計量・置き場"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "使用量・歩留まり"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "カメラによる見守り"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "作業の見守り"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "検査抜けの検知"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "ナレッジ検索"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "規格・報告書"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "異常時の初動"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "自動搬送"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "空容器の供給"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "完成品の搬送"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "納入ラベル発行"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "納入ラベル発行"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "パレット・通い箱管理"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "生産情報と紐づけ"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "出荷・返却の記録"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "どの製品が合うか分からない方へ"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "全工程を横断"
+    },
+    {
+     "sel": "span",
+     "fs": 11.5,
+     "sample": "主な活用工程"
+    },
+    {
+     "sel": "span",
+     "fs": 11.5,
+     "sample": "関連する工程"
+    },
+    {
+     "sel": "span",
+     "fs": 11.5,
+     "sample": "全工程を横断"
+    },
+    {
+     "sel": "figcaption.ph-cap",
+     "fs": 11,
+     "sample": "イメージ写真"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "Vision"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "品質・検査"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "日本・ベトナム"
+    },
+    {
+     "sel": "b",
+     "fs": 11,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "b",
+     "fs": 11,
+     "sample": "AFTER"
+    },
+    {
+     "sel": "cite",
+     "fs": 12.5,
+     "sample": "品質保証課 課長（インタビュー内容は仮）"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "Nexus"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "インドネシア"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "Vision"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "日本"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "個別相談"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "ベトナム"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "sample": "※一井グループ以外の事例は、デザイン用のサンプルです。"
+    },
+    {
+     "sel": "dt",
+     "fs": 12.5,
+     "sample": "累計導入社数"
+    },
+    {
+     "sel": "dt",
+     "fs": 12.5,
+     "sample": "継続利用率"
+    },
+    {
+     "sel": "dt",
+     "fs": 12.5,
+     "sample": "対応業界"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "自動車部品"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "電子部品"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "金属加工"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "樹脂成形"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "食品"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "化学"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "物流"
+    },
+    {
+     "sel": "span.note",
+     "fs": 12,
+     "sample": "※ロゴはデザイン用のダミーです"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "sample": "※数値・業界・ロゴはデザイン用の仮表示です。確定後に、掲"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "EVENTS"
+    },
+    {
+     "sel": "span.cal-m",
+     "fs": 11,
+     "sample": "DEC"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "sample": "THU"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "受付中"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "セミナー"
+    },
+    {
+     "sel": "span.cal-m",
+     "fs": 11,
+     "sample": "JAN"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "sample": "–22"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "展示会"
+    },
+    {
+     "sel": "span.cal-m",
+     "fs": 11,
+     "sample": "FEB"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "sample": "THU"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "工場見学会"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "NEWS"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "お知らせ"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "イベント"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "プレス"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "メディア"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "お知らせ"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "sample": "※掲載内容はデザイン用のサンプルです。"
+    },
+    {
+     "sel": "a",
+     "fs": 12.5,
+     "sample": "プライバシーポリシー"
+    },
+    {
+     "sel": "a",
+     "fs": 12.5,
+     "sample": "サイトポリシー"
+    },
+    {
+     "sel": "a",
+     "fs": 12.5,
+     "sample": "Cookieポリシー"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "sample": "© 2026 iFactiS"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "sample": "Demo photos: Shixart1985 / W"
+    }
+   ],
+   "fails": [
+    {
+     "sel": "small",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "オンライン開催・参加無料｜工場長・生産管理ご担当者向け"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 01"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 02"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 03"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 04"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 05"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 06"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "ratio": 3.25,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "最初の打ち合わせで、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "ベテランの方に、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "導入前に、必ず確かめること"
+    },
+    {
+     "sel": "small",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "STRUGGLE"
+    },
+    {
+     "sel": "small",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "TRY"
+    },
+    {
+     "sel": "small",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "REFINE"
+    },
+    {
+     "sel": "span",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "工程名を押すと、その工程で使える製品にしぼり込めます。"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "01"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "02"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "03"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "04"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "05"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "06"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "生産管理"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "生産計画・作業指示"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "人員配置"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "材料・在庫管理"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "カメラによる見守り"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "ナレッジ検索"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "自動搬送"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "納入ラベル発行"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "パレット・通い箱管理"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "どの製品が合うか分からない方へ"
+    },
+    {
+     "sel": "b",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "cite",
+     "fs": 12.5,
+     "ratio": 3.5,
+     "sample": "品質保証課 課長（インタビュー内容は仮）"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "ratio": 3.25,
+     "sample": "※一井グループ以外の事例は、デザイン用のサンプルです。"
+    },
+    {
+     "sel": "p.eyebrow",
+     "fs": 13,
+     "ratio": 1.64,
+     "sample": "Track Record"
+    },
+    {
+     "sel": "span.jp",
+     "fs": 13,
+     "ratio": 1,
+     "sample": "導入実績"
+    },
+    {
+     "sel": "h2.sec-title",
+     "fs": 28,
+     "ratio": 1,
+     "sample": "現場とともに、"
+    },
+    {
+     "sel": "p.sec-lead",
+     "fs": 15.5,
+     "ratio": 1,
+     "sample": "自社工場での実証から始まり、いまは業種も国も異なる製造現"
+    },
+    {
+     "sel": "dt",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "累計導入社数"
+    },
+    {
+     "sel": "b",
+     "fs": 54,
+     "ratio": 1,
+     "sample": "000"
+    },
+    {
+     "sel": "span",
+     "fs": 14,
+     "ratio": 1,
+     "sample": "社＋"
+    },
+    {
+     "sel": "dt",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "継続利用率"
+    },
+    {
+     "sel": "b",
+     "fs": 54,
+     "ratio": 1,
+     "sample": "00.0"
+    },
+    {
+     "sel": "span",
+     "fs": 14,
+     "ratio": 1,
+     "sample": "％以上"
+    },
+    {
+     "sel": "dt",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "対応業界"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "自動車部品"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "電子部品"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "金属加工"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "樹脂成形"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "食品"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "化学"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "物流"
+    },
+    {
+     "sel": "span.note",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "※ロゴはデザイン用のダミーです"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY A"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "Company B"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY C"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY D"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "Company E"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY F"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY G"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "Company H"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY I"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY J"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "ratio": 1,
+     "sample": "※数値・業界・ロゴはデザイン用の仮表示です。確定後に、掲"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "THU"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "14:00–15:00"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "オンライン・参加無料"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "–22"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "2027.01.20–22"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "会場（確定後に掲載）"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "THU"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "10:00–12:00"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "一井グループ工場（予定）"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.11.10"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.11.04"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.10.22"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.10.06"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.09.18"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "※掲載内容はデザイン用のサンプルです。"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "ratio": 4.44,
+     "sample": "© 2026 iFactiS"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "ratio": 4.44,
+     "sample": "Demo photos: Shixart1985 / W"
+    }
+   ],
+   "breaks": [
+    {
+     "sel": "p.fv-badge",
+     "text": "ためのソリュ｜ーション"
+    },
+    {
+     "sel": "span.ticket-title",
+     "text": "｜工場長・生｜産管理ご担当"
+    },
+    {
+     "sel": "p.eyebrow",
+     "text": "proach｜iFacti"
+    }
+   ],
+   "heroCta": {
+    "top": 613,
+    "bottom": 671
+   },
+   "sections": [
+    "fv",
+    "next-event",
+    "voices",
+    "about",
+    "origin",
+    "products",
+    "cases",
+    "record",
+    null,
+    "contact"
+   ]
+  },
+  "390": {
+   "overflow": 0,
+   "pageHeight": 19742,
+   "small": [
+    {
+     "sel": "span.fv-cap",
+     "fs": 11,
+     "sample": "イメージ写真"
+    },
+    {
+     "sel": "span",
+     "fs": 12,
+     "sample": "製造業がつくった、製造業のためのソリューション"
+    },
+    {
+     "sel": "span.fv-stat-label",
+     "fs": 10.5,
+     "sample": "稼働している国"
+    },
+    {
+     "sel": "span.fv-stat-label",
+     "fs": 10.5,
+     "sample": "現場画面の対応言語"
+    },
+    {
+     "sel": "span.fv-stat-label",
+     "fs": 10.5,
+     "sample": "量産ラインで実証"
+    },
+    {
+     "sel": "span.ticket-label",
+     "fs": 12,
+     "sample": "NEXT EVENT"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "受付中"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "属人化"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "教育の負担"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "情報の分散"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "人のせいになる"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "技能伝承"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "管理の負担"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "写真・動画で、順番どおりに"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "OK・NGの見本を、誰でも同じ目で"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "「止める・呼ぶ・待つ」を迷わず"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "履歴が残り、教え方がそろう"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "sample": "AFTER"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "最初の打ち合わせで、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "ベテランの方に、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "導入前に、必ず確かめること"
+    },
+    {
+     "sel": "figcaption.ph-cap",
+     "fs": 11,
+     "sample": "イメージ写真"
+    },
+    {
+     "sel": "span",
+     "fs": 12,
+     "sample": "工程名を押すと、その工程で使える製品にしぼり込めます。"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "sample": "01"
+    },
+    {
+     "sel": "span.pm-jp",
+     "fs": 12.5,
+     "sample": "生産計画"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "sample": "02"
+    },
+    {
+     "sel": "span.pm-jp",
+     "fs": 12.5,
+     "sample": "調達"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "sample": "03"
+    },
+    {
+     "sel": "span.pm-jp",
+     "fs": 12.5,
+     "sample": "製造"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "sample": "04"
+    },
+    {
+     "sel": "span.pm-jp",
+     "fs": 12.5,
+     "sample": "品質管理"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "sample": "05"
+    },
+    {
+     "sel": "span.pm-jp",
+     "fs": 12.5,
+     "sample": "設備保全"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "sample": "06"
+    },
+    {
+     "sel": "span.pm-jp",
+     "fs": 12.5,
+     "sample": "物流・出荷"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "生産管理"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "受注・計画"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "材料手配"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "進捗・実績"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "納品・原価"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "生産計画・作業指示"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "生産計画"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "作業指示タグ"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "人員配置"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "必要人数"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "人員配置"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "材料・在庫管理"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "計量・置き場"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "使用量・歩留まり"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "カメラによる見守り"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "作業の見守り"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "検査抜けの検知"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "ナレッジ検索"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "規格・報告書"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "異常時の初動"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "自動搬送"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "空容器の供給"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "完成品の搬送"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "納入ラベル発行"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "納入ラベル発行"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "パレット・通い箱管理"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "生産情報と紐づけ"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "出荷・返却の記録"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "どの製品が合うか分からない方へ"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12,
+     "sample": "全工程を横断"
+    },
+    {
+     "sel": "span",
+     "fs": 11.5,
+     "sample": "主な活用工程"
+    },
+    {
+     "sel": "span",
+     "fs": 11.5,
+     "sample": "関連する工程"
+    },
+    {
+     "sel": "span",
+     "fs": 11.5,
+     "sample": "全工程を横断"
+    },
+    {
+     "sel": "figcaption.ph-cap",
+     "fs": 11,
+     "sample": "イメージ写真"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "Vision"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "品質・検査"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "日本・ベトナム"
+    },
+    {
+     "sel": "b",
+     "fs": 11,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "b",
+     "fs": 11,
+     "sample": "AFTER"
+    },
+    {
+     "sel": "cite",
+     "fs": 12.5,
+     "sample": "品質保証課 課長（インタビュー内容は仮）"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "Nexus"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "インドネシア"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "Vision"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "日本"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "個別相談"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "ベトナム"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "sample": "※一井グループ以外の事例は、デザイン用のサンプルです。"
+    },
+    {
+     "sel": "dt",
+     "fs": 12.5,
+     "sample": "累計導入社数"
+    },
+    {
+     "sel": "dt",
+     "fs": 12.5,
+     "sample": "継続利用率"
+    },
+    {
+     "sel": "dt",
+     "fs": 12.5,
+     "sample": "対応業界"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "自動車部品"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "電子部品"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "金属加工"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "樹脂成形"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "食品"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "化学"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "sample": "物流"
+    },
+    {
+     "sel": "span.note",
+     "fs": 12,
+     "sample": "※ロゴはデザイン用のダミーです"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "sample": "※数値・業界・ロゴはデザイン用の仮表示です。確定後に、掲"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "EVENTS"
+    },
+    {
+     "sel": "span.cal-m",
+     "fs": 11,
+     "sample": "DEC"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "sample": "THU"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "受付中"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "セミナー"
+    },
+    {
+     "sel": "span.cal-m",
+     "fs": 11,
+     "sample": "JAN"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "sample": "–22"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "展示会"
+    },
+    {
+     "sel": "span.cal-m",
+     "fs": 11,
+     "sample": "FEB"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "sample": "THU"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "工場見学会"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "NEWS"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "お知らせ"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "イベント"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "プレス"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "メディア"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "お知らせ"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "sample": "※掲載内容はデザイン用のサンプルです。"
+    },
+    {
+     "sel": "a",
+     "fs": 12.5,
+     "sample": "プライバシーポリシー"
+    },
+    {
+     "sel": "a",
+     "fs": 12.5,
+     "sample": "サイトポリシー"
+    },
+    {
+     "sel": "a",
+     "fs": 12.5,
+     "sample": "Cookieポリシー"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "sample": "© 2026 iFactiS"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "sample": "Demo photos: Shixart1985 / W"
+    }
+   ],
+   "fails": [
+    {
+     "sel": "small",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "オンライン開催・参加無料｜工場長・生産管理ご担当者向け"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 01"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 02"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 03"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 04"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 05"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 06"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "ratio": 3.25,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "最初の打ち合わせで、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "ベテランの方に、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "導入前に、必ず確かめること"
+    },
+    {
+     "sel": "small",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "STRUGGLE"
+    },
+    {
+     "sel": "small",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "TRY"
+    },
+    {
+     "sel": "small",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "REFINE"
+    },
+    {
+     "sel": "span",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "工程名を押すと、その工程で使える製品にしぼり込めます。"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "01"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "02"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "03"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "04"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "05"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "06"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "生産管理"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "生産計画・作業指示"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "人員配置"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "材料・在庫管理"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "カメラによる見守り"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "ナレッジ検索"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "自動搬送"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "納入ラベル発行"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "パレット・通い箱管理"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "どの製品が合うか分からない方へ"
+    },
+    {
+     "sel": "b",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "cite",
+     "fs": 12.5,
+     "ratio": 3.5,
+     "sample": "品質保証課 課長（インタビュー内容は仮）"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "ratio": 3.25,
+     "sample": "※一井グループ以外の事例は、デザイン用のサンプルです。"
+    },
+    {
+     "sel": "p.eyebrow",
+     "fs": 13,
+     "ratio": 1.64,
+     "sample": "Track Record"
+    },
+    {
+     "sel": "span.jp",
+     "fs": 13,
+     "ratio": 1,
+     "sample": "導入実績"
+    },
+    {
+     "sel": "h2.sec-title",
+     "fs": 28,
+     "ratio": 1,
+     "sample": "現場とともに、"
+    },
+    {
+     "sel": "p.sec-lead",
+     "fs": 15.5,
+     "ratio": 1,
+     "sample": "自社工場での実証から始まり、いまは業種も国も異なる製造現"
+    },
+    {
+     "sel": "dt",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "累計導入社数"
+    },
+    {
+     "sel": "b",
+     "fs": 54,
+     "ratio": 1,
+     "sample": "000"
+    },
+    {
+     "sel": "span",
+     "fs": 14,
+     "ratio": 1,
+     "sample": "社＋"
+    },
+    {
+     "sel": "dt",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "継続利用率"
+    },
+    {
+     "sel": "b",
+     "fs": 54,
+     "ratio": 1,
+     "sample": "00.0"
+    },
+    {
+     "sel": "span",
+     "fs": 14,
+     "ratio": 1,
+     "sample": "％以上"
+    },
+    {
+     "sel": "dt",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "対応業界"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "自動車部品"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "電子部品"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "金属加工"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "樹脂成形"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "食品"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "化学"
+    },
+    {
+     "sel": "li",
+     "fs": 12.5,
+     "ratio": 1,
+     "sample": "物流"
+    },
+    {
+     "sel": "span.note",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "※ロゴはデザイン用のダミーです"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY A"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "Company B"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY C"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY D"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "Company E"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY F"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY G"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "Company H"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY I"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 13,
+     "ratio": 2.46,
+     "sample": "COMPANY J"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "ratio": 1,
+     "sample": "※数値・業界・ロゴはデザイン用の仮表示です。確定後に、掲"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "THU"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "14:00–15:00"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "オンライン・参加無料"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "–22"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "2027.01.20–22"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "会場（確定後に掲載）"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "THU"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "10:00–12:00"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "一井グループ工場（予定）"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.11.10"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.11.04"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.10.22"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.10.06"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.09.18"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "※掲載内容はデザイン用のサンプルです。"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "ratio": 4.44,
+     "sample": "© 2026 iFactiS"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "ratio": 4.44,
+     "sample": "Demo photos: Shixart1985 / W"
+    }
+   ],
+   "breaks": [
+    {
+     "sel": "span.ticket-title",
+     "text": "生産管理ご担｜当者向け"
+    },
+    {
+     "sel": "p.kw-quote",
+     "text": "、何を基準に｜していますか"
+    }
+   ],
+   "heroCta": {
+    "top": 602,
+    "bottom": 660
+   },
+   "sections": [
+    "fv",
+    "next-event",
+    "voices",
+    "about",
+    "origin",
+    "products",
+    "cases",
+    "record",
+    null,
+    "contact"
+   ]
+  },
+  "768": {
+   "overflow": 0,
+   "pageHeight": 16168,
+   "small": [
+    {
+     "sel": "span.fv-cap",
+     "fs": 11,
+     "sample": "イメージ写真"
+    },
+    {
+     "sel": "span.ticket-label",
+     "fs": 12,
+     "sample": "NEXT EVENT"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "受付中"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "属人化"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "教育の負担"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "情報の分散"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "人のせいになる"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "技能伝承"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "管理の負担"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "写真・動画で、順番どおりに"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "OK・NGの見本を、誰でも同じ目で"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "「止める・呼ぶ・待つ」を迷わず"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "履歴が残り、教え方がそろう"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "sample": "AFTER"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "最初の打ち合わせで、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "ベテランの方に、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "導入前に、必ず確かめること"
+    },
+    {
+     "sel": "figcaption.ph-cap",
+     "fs": 11,
+     "sample": "イメージ写真"
+    },
+    {
+     "sel": "th.pm-corner",
+     "fs": 11,
+     "sample": "PRODUCT"
+    },
+    {
+     "sel": "span",
+     "fs": 11,
+     "sample": "/"
+    },
+    {
+     "sel": "span.pm-corner-arrow",
+     "fs": 11,
+     "sample": "→"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "sample": "PLAN"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "sample": "SOURCE"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "sample": "MAKE"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "sample": "QUALITY"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "sample": "MAINTAIN"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "sample": "LOGISTICS"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "生産管理"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "受注・計画"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "材料手配"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "進捗・実績"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "納品・原価"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "生産計画・作業指示"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "生産計画"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "作業指示タグ"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "人員配置"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "必要人数"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "人員配置"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "材料・在庫管理"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "計量・置き場"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "使用量・歩留まり"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "カメラによる見守り"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "作業の見守り"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "検査抜けの検知"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "ナレッジ検索"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "規格・報告書"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "異常時の初動"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "自動搬送"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "空容器の供給"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "完成品の搬送"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "納入ラベル発行"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "納入ラベル発行"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "パレット・通い箱管理"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "生産情報と紐づけ"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "出荷・返却の記録"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "どの製品が合うか分からない方へ"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "全工程を横断"
+    },
+    {
+     "sel": "span",
+     "fs": 12.5,
+     "sample": "主な活用工程"
+    },
+    {
+     "sel": "span",
+     "fs": 12.5,
+     "sample": "関連する工程"
+    },
+    {
+     "sel": "span",
+     "fs": 12.5,
+     "sample": "全工程を横断"
+    },
+    {
+     "sel": "figcaption.ph-cap",
+     "fs": 11,
+     "sample": "イメージ写真"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "Vision"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "品質・検査"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "日本・ベトナム"
+    },
+    {
+     "sel": "b",
+     "fs": 11,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "b",
+     "fs": 11,
+     "sample": "AFTER"
+    },
+    {
+     "sel": "cite",
+     "fs": 12.5,
+     "sample": "品質保証課 課長（インタビュー内容は仮）"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "Nexus"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "インドネシア"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "Vision"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "日本"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "個別相談"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "ベトナム"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "sample": "※一井グループ以外の事例は、デザイン用のサンプルです。"
+    },
+    {
+     "sel": "span.note",
+     "fs": 12,
+     "sample": "※ロゴはデザイン用のダミーです"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "sample": "※数値・業界・ロゴはデザイン用の仮表示です。確定後に、掲"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "EVENTS"
+    },
+    {
+     "sel": "span.cal-m",
+     "fs": 11,
+     "sample": "DEC"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "sample": "THU"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "受付中"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "セミナー"
+    },
+    {
+     "sel": "span.cal-m",
+     "fs": 11,
+     "sample": "JAN"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "sample": "–22"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "展示会"
+    },
+    {
+     "sel": "span.cal-m",
+     "fs": 11,
+     "sample": "FEB"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "sample": "THU"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "工場見学会"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "NEWS"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "お知らせ"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "イベント"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "プレス"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "メディア"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "お知らせ"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "sample": "※掲載内容はデザイン用のサンプルです。"
+    },
+    {
+     "sel": "a",
+     "fs": 12.5,
+     "sample": "プライバシーポリシー"
+    },
+    {
+     "sel": "a",
+     "fs": 12.5,
+     "sample": "サイトポリシー"
+    },
+    {
+     "sel": "a",
+     "fs": 12.5,
+     "sample": "Cookieポリシー"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "sample": "© 2026 iFactiS"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "sample": "Demo photos: Shixart1985 / W"
+    }
+   ],
+   "fails": [
+    {
+     "sel": "small",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "オンライン開催・参加無料｜工場長・生産管理ご担当者向け"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 01"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 02"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 03"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 04"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 05"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 06"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "ratio": 3.25,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "最初の打ち合わせで、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "ベテランの方に、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "導入前に、必ず確かめること"
+    },
+    {
+     "sel": "small",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "STRUGGLE"
+    },
+    {
+     "sel": "small",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "TRY"
+    },
+    {
+     "sel": "small",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "REFINE"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "工程名を押すと、その工程で使える製品にしぼり込めます。"
+    },
+    {
+     "sel": "th.pm-corner",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "PRODUCT"
+    },
+    {
+     "sel": "span",
+     "fs": 11,
+     "ratio": 1.19,
+     "sample": "/"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "01"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "ratio": 3.25,
+     "sample": "PLAN"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "02"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "ratio": 3.25,
+     "sample": "SOURCE"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "03"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "ratio": 3.25,
+     "sample": "MAKE"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "04"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "ratio": 3.25,
+     "sample": "QUALITY"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "05"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "ratio": 3.25,
+     "sample": "MAINTAIN"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "06"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "ratio": 3.25,
+     "sample": "LOGISTICS"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "生産管理"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "生産計画・作業指示"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "人員配置"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "材料・在庫管理"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "カメラによる見守り"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "ナレッジ検索"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "自動搬送"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "納入ラベル発行"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "パレット・通い箱管理"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "どの製品が合うか分からない方へ"
+    },
+    {
+     "sel": "b",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "cite",
+     "fs": 12.5,
+     "ratio": 3.5,
+     "sample": "品質保証課 課長（インタビュー内容は仮）"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "ratio": 3.25,
+     "sample": "※一井グループ以外の事例は、デザイン用のサンプルです。"
+    },
+    {
+     "sel": "p.eyebrow",
+     "fs": 13,
+     "ratio": 1.64,
+     "sample": "Track Record"
+    },
+    {
+     "sel": "span.jp",
+     "fs": 13,
+     "ratio": 1,
+     "sample": "導入実績"
+    },
+    {
+     "sel": "h2.sec-title",
+     "fs": 28,
+     "ratio": 1,
+     "sample": "現場とともに、"
+    },
+    {
+     "sel": "p.sec-lead",
+     "fs": 17,
+     "ratio": 1,
+     "sample": "自社工場での実証から始まり、いまは業種も国も異なる製造現"
+    },
+    {
+     "sel": "dt",
+     "fs": 14,
+     "ratio": 1,
+     "sample": "累計導入社数"
+    },
+    {
+     "sel": "b",
+     "fs": 64,
+     "ratio": 1,
+     "sample": "000"
+    },
+    {
+     "sel": "span",
+     "fs": 20,
+     "ratio": 1,
+     "sample": "社＋"
+    },
+    {
+     "sel": "dt",
+     "fs": 14,
+     "ratio": 1,
+     "sample": "継続利用率"
+    },
+    {
+     "sel": "b",
+     "fs": 64,
+     "ratio": 1,
+     "sample": "00.0"
+    },
+    {
+     "sel": "span",
+     "fs": 20,
+     "ratio": 1,
+     "sample": "％以上"
+    },
+    {
+     "sel": "dt",
+     "fs": 14,
+     "ratio": 1,
+     "sample": "対応業界"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "自動車部品"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "電子部品"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "金属加工"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "樹脂成形"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "食品"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "化学"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "物流"
+    },
+    {
+     "sel": "span.note",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "※ロゴはデザイン用のダミーです"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY A"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 20,
+     "ratio": 2.46,
+     "sample": "Company B"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY C"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY D"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 20,
+     "ratio": 2.46,
+     "sample": "Company E"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY F"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY G"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 20,
+     "ratio": 2.46,
+     "sample": "Company H"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY I"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY J"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "ratio": 1,
+     "sample": "※数値・業界・ロゴはデザイン用の仮表示です。確定後に、掲"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "THU"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "14:00–15:00"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "オンライン・参加無料"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "–22"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "2027.01.20–22"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "会場（確定後に掲載）"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "THU"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "10:00–12:00"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "一井グループ工場（予定）"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.11.10"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.11.04"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.10.22"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.10.06"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.09.18"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "※掲載内容はデザイン用のサンプルです。"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "ratio": 4.44,
+     "sample": "© 2026 iFactiS"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "ratio": 4.44,
+     "sample": "Demo photos: Shixart1985 / W"
+    }
+   ],
+   "breaks": [
+    {
+     "sel": "span.ticket-title",
+     "text": "から始める生｜産管理セミナ / る生産管理セ｜ミナーオンラ / 場長・生産管｜理ご担当者向"
+    },
+    {
+     "sel": "span.pm-pill",
+     "text": "使用量・歩留｜まり"
+    },
+    {
+     "sel": "span.pm-pill",
+     "text": "検査抜けの検｜知"
+    },
+    {
+     "sel": "span.pm-pill",
+     "text": "納入ラベル発｜行"
+    },
+    {
+     "sel": "span.pm-pill",
+     "text": "生産情報と紐づけ (dòng cuối 2 ký tự)"
+    },
+    {
+     "sel": "span.pm-pill",
+     "text": "出荷・返却の記録 (dòng cuối 2 ký tự)"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "text": "か分からない方へ (dòng cuối 2 ký tự)"
+    }
+   ],
+   "heroCta": {
+    "top": 599,
+    "bottom": 657
+   },
+   "sections": [
+    "fv",
+    "next-event",
+    "voices",
+    "about",
+    "origin",
+    "products",
+    "cases",
+    "record",
+    null,
+    "contact"
+   ]
+  },
+  "1440": {
+   "overflow": 0,
+   "pageHeight": 11799,
+   "small": [
+    {
+     "sel": "span.fv-cap",
+     "fs": 11,
+     "sample": "イメージ写真"
+    },
+    {
+     "sel": "i",
+     "fs": 11,
+     "sample": "JP"
+    },
+    {
+     "sel": "i",
+     "fs": 11,
+     "sample": "ID"
+    },
+    {
+     "sel": "i",
+     "fs": 11,
+     "sample": "VN"
+    },
+    {
+     "sel": "i",
+     "fs": 11,
+     "sample": "JA"
+    },
+    {
+     "sel": "i",
+     "fs": 11,
+     "sample": "EN"
+    },
+    {
+     "sel": "i",
+     "fs": 11,
+     "sample": "ID"
+    },
+    {
+     "sel": "i",
+     "fs": 11,
+     "sample": "VI"
+    },
+    {
+     "sel": "span.ticket-label",
+     "fs": 12,
+     "sample": "NEXT EVENT"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "受付中"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "属人化"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "教育の負担"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "情報の分散"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "人のせいになる"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "技能伝承"
+    },
+    {
+     "sel": "span.voice-tag",
+     "fs": 12,
+     "sample": "管理の負担"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "写真・動画で、順番どおりに"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "OK・NGの見本を、誰でも同じ目で"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "「止める・呼ぶ・待つ」を迷わず"
+    },
+    {
+     "sel": "small",
+     "fs": 12.5,
+     "sample": "履歴が残り、教え方がそろう"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "sample": "AFTER"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "最初の打ち合わせで、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "ベテランの方に、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "導入前に、必ず確かめること"
+    },
+    {
+     "sel": "figcaption.ph-cap",
+     "fs": 11,
+     "sample": "イメージ写真"
+    },
+    {
+     "sel": "th.pm-corner",
+     "fs": 11,
+     "sample": "PRODUCT"
+    },
+    {
+     "sel": "span",
+     "fs": 11,
+     "sample": "/"
+    },
+    {
+     "sel": "span.pm-corner-arrow",
+     "fs": 11,
+     "sample": "→"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "sample": "PLAN"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "sample": "SOURCE"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "sample": "MAKE"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "sample": "QUALITY"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "sample": "MAINTAIN"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "sample": "LOGISTICS"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "生産管理"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "受注・計画"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "材料手配"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "進捗・実績"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "納品・原価"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "生産計画・作業指示"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "生産計画"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "作業指示タグ"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "人員配置"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "必要人数"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "人員配置"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "材料・在庫管理"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "計量・置き場"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "使用量・歩留まり"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "カメラによる見守り"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "作業の見守り"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "検査抜けの検知"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "ナレッジ検索"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "規格・報告書"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "異常時の初動"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "自動搬送"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "空容器の供給"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "完成品の搬送"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "納入ラベル発行"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "納入ラベル発行"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "パレット・通い箱管理"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "生産情報と紐づけ"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "出荷・返却の記録"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "sample": "どの製品が合うか分からない方へ"
+    },
+    {
+     "sel": "span.pm-pill",
+     "fs": 12.5,
+     "sample": "全工程を横断"
+    },
+    {
+     "sel": "span",
+     "fs": 12.5,
+     "sample": "主な活用工程"
+    },
+    {
+     "sel": "span",
+     "fs": 12.5,
+     "sample": "関連する工程"
+    },
+    {
+     "sel": "span",
+     "fs": 12.5,
+     "sample": "全工程を横断"
+    },
+    {
+     "sel": "figcaption.ph-cap",
+     "fs": 11,
+     "sample": "イメージ写真"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "Vision"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "品質・検査"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "日本・ベトナム"
+    },
+    {
+     "sel": "b",
+     "fs": 11,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "b",
+     "fs": 11,
+     "sample": "AFTER"
+    },
+    {
+     "sel": "cite",
+     "fs": 12.5,
+     "sample": "品質保証課 課長（インタビュー内容は仮）"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "Nexus"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "インドネシア"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "Vision"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "日本"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "個別相談"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "ベトナム"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "sample": "※一井グループ以外の事例は、デザイン用のサンプルです。"
+    },
+    {
+     "sel": "span.note",
+     "fs": 12,
+     "sample": "※ロゴはデザイン用のダミーです"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "sample": "※数値・業界・ロゴはデザイン用の仮表示です。確定後に、掲"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "EVENTS"
+    },
+    {
+     "sel": "span.cal-m",
+     "fs": 11,
+     "sample": "DEC"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "sample": "THU"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "受付中"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "セミナー"
+    },
+    {
+     "sel": "span.cal-m",
+     "fs": 11,
+     "sample": "JAN"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "sample": "–22"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "展示会"
+    },
+    {
+     "sel": "span.cal-m",
+     "fs": 11,
+     "sample": "FEB"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "sample": "THU"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "工場見学会"
+    },
+    {
+     "sel": "small",
+     "fs": 12,
+     "sample": "NEWS"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "お知らせ"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "イベント"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "プレス"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "メディア"
+    },
+    {
+     "sel": "span.badge",
+     "fs": 11,
+     "sample": "お知らせ"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "sample": "※掲載内容はデザイン用のサンプルです。"
+    },
+    {
+     "sel": "a",
+     "fs": 12.5,
+     "sample": "プライバシーポリシー"
+    },
+    {
+     "sel": "a",
+     "fs": 12.5,
+     "sample": "サイトポリシー"
+    },
+    {
+     "sel": "a",
+     "fs": 12.5,
+     "sample": "Cookieポリシー"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "sample": "© 2026 iFactiS"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "sample": "Demo photos: Shixart1985 / W"
+    }
+   ],
+   "fails": [
+    {
+     "sel": "small",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "オンライン開催・参加無料｜工場長・生産管理ご担当者向け"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 01"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 02"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 03"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 04"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 05"
+    },
+    {
+     "sel": "span.voice-no",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "VOICE 06"
+    },
+    {
+     "sel": "span.flow-label",
+     "fs": 12,
+     "ratio": 3.25,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "最初の打ち合わせで、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "ベテランの方に、私たちが聞くこと"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "導入前に、必ず確かめること"
+    },
+    {
+     "sel": "small",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "STRUGGLE"
+    },
+    {
+     "sel": "small",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "TRY"
+    },
+    {
+     "sel": "small",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "REFINE"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "工程名を押すと、その工程で使える製品にしぼり込めます。"
+    },
+    {
+     "sel": "th.pm-corner",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "PRODUCT"
+    },
+    {
+     "sel": "span",
+     "fs": 11,
+     "ratio": 1.19,
+     "sample": "/"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "01"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "ratio": 3.25,
+     "sample": "PLAN"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "02"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "ratio": 3.25,
+     "sample": "SOURCE"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "03"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "ratio": 3.25,
+     "sample": "MAKE"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "04"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "ratio": 3.25,
+     "sample": "QUALITY"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "05"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "ratio": 3.25,
+     "sample": "MAINTAIN"
+    },
+    {
+     "sel": "span.pn",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "06"
+    },
+    {
+     "sel": "small",
+     "fs": 10,
+     "ratio": 3.25,
+     "sample": "LOGISTICS"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "生産管理"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "生産計画・作業指示"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "人員配置"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "材料・在庫管理"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "カメラによる見守り"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "ナレッジ検索"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "自動搬送"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "納入ラベル発行"
+    },
+    {
+     "sel": "small",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "iFactiS"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.5,
+     "sample": "パレット・通い箱管理"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "fs": 11.5,
+     "ratio": 3.43,
+     "sample": "どの製品が合うか分からない方へ"
+    },
+    {
+     "sel": "b",
+     "fs": 11,
+     "ratio": 3.25,
+     "sample": "BEFORE"
+    },
+    {
+     "sel": "cite",
+     "fs": 12.5,
+     "ratio": 3.5,
+     "sample": "品質保証課 課長（インタビュー内容は仮）"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "ratio": 3.25,
+     "sample": "※一井グループ以外の事例は、デザイン用のサンプルです。"
+    },
+    {
+     "sel": "p.eyebrow",
+     "fs": 13,
+     "ratio": 1.64,
+     "sample": "Track Record"
+    },
+    {
+     "sel": "span.jp",
+     "fs": 13,
+     "ratio": 1,
+     "sample": "導入実績"
+    },
+    {
+     "sel": "h2.sec-title",
+     "fs": 44,
+     "ratio": 1,
+     "sample": "現場とともに、"
+    },
+    {
+     "sel": "p.sec-lead",
+     "fs": 17,
+     "ratio": 1,
+     "sample": "自社工場での実証から始まり、いまは業種も国も異なる製造現"
+    },
+    {
+     "sel": "dt",
+     "fs": 14,
+     "ratio": 1,
+     "sample": "累計導入社数"
+    },
+    {
+     "sel": "b",
+     "fs": 96,
+     "ratio": 1,
+     "sample": "000"
+    },
+    {
+     "sel": "span",
+     "fs": 20,
+     "ratio": 1,
+     "sample": "社＋"
+    },
+    {
+     "sel": "dt",
+     "fs": 14,
+     "ratio": 1,
+     "sample": "継続利用率"
+    },
+    {
+     "sel": "b",
+     "fs": 96,
+     "ratio": 1,
+     "sample": "00.0"
+    },
+    {
+     "sel": "span",
+     "fs": 20,
+     "ratio": 1,
+     "sample": "％以上"
+    },
+    {
+     "sel": "dt",
+     "fs": 14,
+     "ratio": 1,
+     "sample": "対応業界"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "自動車部品"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "電子部品"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "金属加工"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "樹脂成形"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "食品"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "化学"
+    },
+    {
+     "sel": "li",
+     "fs": 13.5,
+     "ratio": 1,
+     "sample": "物流"
+    },
+    {
+     "sel": "span.note",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "※ロゴはデザイン用のダミーです"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY A"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 20,
+     "ratio": 2.46,
+     "sample": "Company B"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY C"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY D"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 20,
+     "ratio": 2.46,
+     "sample": "Company E"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY F"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY G"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 20,
+     "ratio": 2.46,
+     "sample": "Company H"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY I"
+    },
+    {
+     "sel": "span.client-name",
+     "fs": 16,
+     "ratio": 2.46,
+     "sample": "COMPANY J"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "ratio": 1,
+     "sample": "※数値・業界・ロゴはデザイン用の仮表示です。確定後に、掲"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "THU"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "14:00–15:00"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "オンライン・参加無料"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "–22"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "2027.01.20–22"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "会場（確定後に掲載）"
+    },
+    {
+     "sel": "span.cal-w",
+     "fs": 11,
+     "ratio": 3.5,
+     "sample": "THU"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "10:00–12:00"
+    },
+    {
+     "sel": "span",
+     "fs": 13,
+     "ratio": 3.5,
+     "sample": "一井グループ工場（予定）"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.11.10"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.11.04"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.10.22"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.10.06"
+    },
+    {
+     "sel": "time",
+     "fs": 14,
+     "ratio": 3.5,
+     "sample": "2026.09.18"
+    },
+    {
+     "sel": "p.note",
+     "fs": 12,
+     "ratio": 3.5,
+     "sample": "※掲載内容はデザイン用のサンプルです。"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "ratio": 4.44,
+     "sample": "© 2026 iFactiS"
+    },
+    {
+     "sel": "span.copyright",
+     "fs": 12,
+     "ratio": 4.44,
+     "sample": "Demo photos: Shixart1985 / W"
+    }
+   ],
+   "breaks": [
+    {
+     "sel": "p.kw-quote",
+     "text": "、何を基準に｜していますか"
+    },
+    {
+     "sel": "span.pm-pcat",
+     "text": "か分からない方へ (dòng cuối 2 ký tự)"
+    }
+   ],
+   "heroCta": {
+    "top": 652,
+    "bottom": 710
+   },
+   "sections": [
+    "fv",
+    "next-event",
+    "voices",
+    "about",
+    "origin",
+    "products",
+    "cases",
+    "record",
+    null,
+    "contact"
+   ]
+  }
+ },
+ "firstView": {
+  "390x844": {
+   "ctaTop": 602,
+   "ctaBottom": 660,
+   "vh": 844,
+   "visible": true
+  },
+  "375x667": {
+   "ctaTop": 597,
+   "ctaBottom": 655,
+   "vh": 667,
+   "visible": true
+  },
+  "360x800": {
+   "ctaTop": 592,
+   "ctaBottom": 650,
+   "vh": 800,
+   "visible": true
+  },
+  "320x568": {
+   "ctaTop": 613,
+   "ctaBottom": 671,
+   "vh": 568,
+   "visible": false
+  }
+ }
+}

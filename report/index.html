@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>So sánh trước / sau</title>
+<style>
+  :root { --ink: #0f1d33; --ink-2: #46556d; --line: #dde4ee; --bg: #f4f7fb; --card: #fff; --blue: #044197; --amber: #7a4f00; --amber-bg: #fff6dc; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink: #e8eef8; --ink-2: #a9b6ca; --line: #2b3a52; --bg: #0e1626; --card: #16213a; --blue: #7fb0ff; --amber: #ffd98a; --amber-bg: #3a2e10; } }
+  :root[data-theme="dark"] { --ink: #e8eef8; --ink-2: #a9b6ca; --line: #2b3a52; --bg: #0e1626; --card: #16213a; --blue: #7fb0ff; --amber: #ffd98a; --amber-bg: #3a2e10; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, "Hiragino Sans", "Noto Sans JP", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+  header { padding: 28px 16px 8px; max-width: 1400px; margin: 0 auto; }
+  h1 { margin: 0; font-size: 26px; }
+  header p { margin: 6px 0 0; color: var(--ink-2); }
+  nav { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+  nav ul { list-style: none; margin: 0 auto; padding: 10px 16px; max-width: 1400px; display: flex; gap: 8px; overflow-x: auto; }
+  nav a { display: inline-block; white-space: nowrap; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); text-decoration: none; font-size: 14px; }
+  nav a:hover { border-color: var(--blue); color: var(--blue); }
+  main { max-width: 1400px; margin: 0 auto; padding: 8px 16px 64px; }
+  section { margin-top: 36px; }
+  h2 { font-size: 21px; margin: 0; }
+  .issues { margin: 4px 0 0; color: var(--ink-2); font-size: 14px; }
+  .changes { margin: 10px 0 0; padding-left: 20px; font-size: 15px; }
+  .changes li + li { margin-top: 2px; }
+  .tag { display: inline-block; padding: 0 6px; border-radius: 4px; border: 1px dashed #c98a00; background: var(--amber-bg); color: var(--amber); font-size: 12px; font-weight: 700; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .pair.sp { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  figure { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  figcaption { display: flex; justify-content: space-between; gap: 8px; padding: 8px 12px; font-size: 13px; font-weight: 700; border-bottom: 1px solid var(--line); }
+  figcaption .b { color: #b42318; } figcaption .a { color: #067647; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) figcaption .b { color: #ff8a80; } :root:not([data-theme="light"]) figcaption .a { color: #6ee7a8; } }
+  figure a { display: block; max-height: 900px; overflow: auto; }
+  figure img { display: block; width: 100%; height: auto; }
+  .empty { padding: 32px 12px; text-align: center; color: var(--ink-2); font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; margin-top: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; font-size: 14px; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { background: var(--bg); }
+  td.num { font-variant-numeric: tabular-nums; }
+  .wrap { overflow-x: auto; }
+  @media (max-width: 760px) { .pair, .pair.sp { grid-template-columns: 1fr; } h1 { font-size: 22px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>iFactiS — So sánh trước / sau (bản thử nghiệm đầu tiên theo #27)</h1>
+  <p>Ngày chụp: 01/12/2026 · Chrome 151 (headless) · "Trước" = commit <code>a4eab2a</code> (master), "Sau" = nhánh <code>feature/issue27-first-version</code> (chưa commit). Bấm vào ảnh để mở ảnh gốc.</p>
+</header>
+<nav aria-label="Mục lục"><ul>
+  <li><a href="#metrics">Số liệu</a></li>
+  <li><a href="#order">Thứ tự trang</a></li>
+  <li><a href="#hero">Hero</a></li>
+  <li><a href="#mobile">Mobile màn hình đầu</a></li>
+  <li><a href="#voices">Voices</a></li>
+  <li><a href="#products">Sản phẩm</a></li>
+  <li><a href="#cases">Case</a></li>
+  <li><a href="#record">Track record</a></li>
+  <li><a href="#flow">Quy trình</a></li>
+  <li><a href="#faq">FAQ</a></li>
+  <li><a href="#contact">Liên hệ</a></li>
+  <li><a href="#footer">Header / Footer</a></li>
+</ul></nav>
+<main>
+
+<section id="metrics">
+  <h2>Số liệu đo tự động (cùng một script cho cả hai bản)</h2>
+  <div class="wrap"><table>
+    <thead><tr><th>Chỉ số</th><th>1440px</th><th>768px</th><th>390px</th><th>320px</th></tr></thead>
+    <tbody>
+      <tr><td>Chữ hiển thị nhỏ hơn 13px (số phần tử)</td><td class="num">117 → 22</td><td class="num">110 → 22</td><td class="num">128 → 22</td><td class="num">128 → 22</td></tr>
+      <tr><td>Chữ không đạt tương phản WCAG AA</td><td class="num">98 → 0</td><td class="num">98 → 0</td><td class="num">90 → 0</td><td class="num">90 → 0</td></tr>
+      <tr><td>Chỗ bị ngắt giữa từ (tiêu đề, nút, nhãn)</td><td class="num">2 → 1*</td><td class="num">7 → 0</td><td class="num">2 → 1*</td><td class="num">3 → 1*</td></tr>
+      <tr><td>Tràn ngang</td><td>không → không</td><td>không → không</td><td>không → không</td><td>326px → không</td></tr>
+    </tbody>
+  </table></div>
+  <p class="issues">22 phần tử còn dưới 13px đều là nhãn phụ tiếng Anh, luôn có tiếng Nhật đi kèm ("Voices", "FOR MANUFACTURERS", chữ nhỏ "iFactiS" trước tên sản phẩm). * Chỗ còn lại (「何を基準に｜していますか」「この事例に｜ついて相談する」) là ranh giới 文節 hợp lệ; công cụ tách từ báo nhầm.</p>
+  <div class="wrap"><table>
+    <thead><tr><th>Nút 「業務改善を相談する」 ở màn hình đầu (#24)</th><th>390×844</th><th>375×667</th><th>360×800</th><th>320×568</th></tr></thead>
+    <tbody>
+      <tr><td>Mép dưới của nút (px tính từ đỉnh)</td><td class="num">660 → 568</td><td class="num">655 → 523</td><td class="num">650 → 598</td><td class="num">671 (khuất) → 507</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="order">
+  <h2>Thứ tự trang & toàn trang</h2>
+  <p class="issues">#15 · #13 · #5 · #18</p>
+  <ul class="changes">
+    <li>Trước: Hero → Voices → Cách nghĩ → Nguồn gốc → Sản phẩm → Case → Track record → Sự kiện/Tin tức → Liên hệ</li>
+    <li>Sau: Hero → Voices → <b>Sản phẩm</b> → <b>Case</b> → Cách nghĩ → Nguồn gốc → Sự kiện/Tin tức → <b>Quy trình triển khai (mới)</b> → <b>FAQ (mới)</b> → Liên hệ</li>
+    <li>Bỏ section Track record vì toàn bộ là số giả (000社＋, 00.0％) và logo giả.</li>
+  </ul>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>PC 1440</span></figcaption><a href="before/full-1440.jpg"><img src="before/full-1440.jpg" alt="Toàn trang trước, PC" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>PC 1440</span></figcaption><a href="after/full-1440.jpg"><img src="after/full-1440.jpg" alt="Toàn trang sau, PC" loading="lazy"></a></figure>
+  </div>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>SP 390</span></figcaption><a href="before/full-390.jpg"><img src="before/full-390.jpg" alt="Toàn trang trước, mobile" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>SP 390</span></figcaption><a href="after/full-390.jpg"><img src="after/full-390.jpg" alt="Toàn trang sau, mobile" loading="lazy"></a></figure>
+  </div>
+</section>
+
+<section id="hero">
+  <h2>Hero + dải số liệu + vé sự kiện</h2>
+  <p class="issues">#8 · #12 · #13 · #11 · #21 · #24</p>
+  <ul class="changes">
+    <li>#12 Câu phụ nói rõ loại dịch vụ và phạm vi: 「生産管理・作業指示・検査・在庫・出荷まで。工場の“人頼み”を減らす現場向けのシステムを、いちばん困っている工程から導入できます。」</li>
+    <li>#8 Quan hệ với 一井 chuyển thành dòng phụ dưới CTA, có link 「開発の背景」. Thêm hàng chip 「工程から探す」: bấm vào sẽ mở tab bảng công đoạn và lọc sẵn theo công đoạn đó.</li>
+    <li>#13 Dải số liệu ghi rõ đang đếm gì (日本・インドネシア・ベトナム / 日本語・英語・インドネシア語・ベトナム語). Kèm ghi chú <span class="tag">確認中</span> về cách đếm và phạm vi sản phẩm.</li>
+    <li>#11 「参加無料」 được làm nổi bằng viền đỏ. Dòng đối tượng tham gia đổi sang màu đậm hơn, 14px.</li>
+  </ul>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>PC 1440</span></figcaption><a href="before/sec-hero-1440.jpg"><img src="before/sec-hero-1440.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>PC 1440</span></figcaption><a href="after/sec-hero-1440.jpg"><img src="after/sec-hero-1440.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>SP 390</span></figcaption><a href="before/sec-hero-390.jpg"><img src="before/sec-hero-390.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>SP 390</span></figcaption><a href="after/sec-hero-390.jpg"><img src="after/sec-hero-390.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+</section>
+
+<section id="mobile">
+  <h2>Mobile: màn hình đầu tiên & CTA cố định</h2>
+  <p class="issues">#24 · #21</p>
+  <ul class="changes">
+    <li>Giảm khoảng trống phía trên hero (132px → 56px). Trên màn hình thấp (cao ≤ 760px) ẩn animation 「勘→判断基準」. Giữ nguyên cỡ chữ, không thu nhỏ.</li>
+    <li>CTA cố định có 2 nút 「相談する」 + 「資料を請求」. Thanh này hiện khi nút ở hero nằm ngoài màn hình, và ẩn khi tới phần liên hệ hoặc footer.</li>
+    <li>Ở 320px: hết tràn ngang (trước rộng 326px do nhãn section đặt <code>nowrap</code>). Badge 「ソリュ｜ーション」 không còn bị ngắt giữa từ.</li>
+  </ul>
+  <div class="pair sp">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>320×568</span></figcaption><a href="before/fv-320x568.jpg"><img src="before/fv-320x568.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>320×568</span></figcaption><a href="after/fv-320x568.jpg"><img src="after/fv-320x568.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="b">TRƯỚC</span><span>375×667</span></figcaption><a href="before/fv-375x667.jpg"><img src="before/fv-375x667.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>375×667</span></figcaption><a href="after/fv-375x667.jpg"><img src="after/fv-375x667.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+  <div class="pair sp">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>390×844</span></figcaption><a href="before/fv-390x844.jpg"><img src="before/fv-390x844.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>390×844</span></figcaption><a href="after/fv-390x844.jpg"><img src="after/fv-390x844.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="b">TRƯỚC</span><span>360×800</span></figcaption><a href="before/fv-360x800.jpg"><img src="before/fv-360x800.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>CTA cố định khi cuộn</span></figcaption><a href="after/sticky-390x844.jpg"><img src="after/sticky-390x844.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+</section>
+
+<section id="voices">
+  <h2>Voices (現場の声)</h2>
+  <p class="issues">#14 · #25 · #23</p>
+  <ul class="changes">
+    <li>#25 Bong bóng mascot: 「うちの工場にも、ありそう…？」 → 「ひとつでも、当てはまりますか？」. Không lặp ý với H2, và nối sang CTA bên dưới.</li>
+    <li>#14 Mỗi VOICE có link sang sản phẩm liên quan, theo bảng ghép tạm đã gửi ở QA (01→WorkTag/TalentLine, 02→WorkTag/Knowledge, 03→Nexus, 04→Vision, 05→Knowledge, 06→個別相談). Thêm ghi chú 「※よくあるお悩みの例」 và khối 「ひとつでも当てはまったら」 với 2 nút (tư vấn / tài liệu) cùng link sang sản phẩm.</li>
+    <li>#23 Nhãn section: tiếng Nhật làm chính (16px, đậm), tiếng Anh làm phụ.</li>
+  </ul>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>PC 1440</span></figcaption><a href="before/sec-voices-1440.jpg"><img src="before/sec-voices-1440.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>PC 1440</span></figcaption><a href="after/sec-voices-1440.jpg"><img src="after/sec-voices-1440.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>SP 390</span></figcaption><a href="before/sec-voices-390.jpg"><img src="before/sec-voices-390.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>SP 390</span></figcaption><a href="after/sec-voices-390.jpg"><img src="after/sec-voices-390.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+</section>
+
+<section id="products">
+  <h2>Sản phẩm (工程別ソリューション)</h2>
+  <p class="issues">#6 · #19 · #20 · #22 · #26 · #4 · #10 · #11</p>
+  <ul class="changes">
+    <li>#6 Thêm tab 「お悩みから探す」 (mặc định) với 9 thẻ. Mỗi thẻ có 「こんな課題に」 → tên sản phẩm + vai trò → mô tả ngắn → link LP. Cả thẻ là một link duy nhất, không lồng link. Bảng công đoạn chuyển sang tab 「工程から探す」. Tab điều khiển được bằng bàn phím (←/→/Home/End).</li>
+    <li>#20 Dùng chung một bộ "vai trò" cho cả thẻ, bảng và nhãn. #19 Chỉ Vision và Knowledge có ô 「AIの使いどころ」 <span class="tag">確認中</span>, không gắn nhãn AI cho sản phẩm khác.</li>
+    <li>#26 Chỉ giữ một câu hướng dẫn ngay trên bảng, sửa cho khớp hành vi thật: 「工程名を押すと、その工程で使える製品が分かります。」. Lead rút gọn, bong bóng mascot đổi sang câu không mang tính hướng dẫn.</li>
+    <li>#22 Vai trò dưới tên sản phẩm 11.5px xám → 13.5px đậm. Pill 12.5 → 13.5px. Ô góc bảng dùng tiếng Nhật. Chèn <code>&lt;wbr&gt;</code> để không ngắt 「歩留｜まり」「検｜知」「発｜行」.</li>
+    <li>#4 Thêm hàng 「サービス資料を請求する」 dưới danh sách sản phẩm.</li>
+  </ul>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>PC 1440</span></figcaption><a href="before/sec-products-1440.jpg"><img src="before/sec-products-1440.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU — tab お悩みから探す</span><span>PC 1440</span></figcaption><a href="after/sec-products-1440.jpg"><img src="after/sec-products-1440.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC — lọc 「製造」</span><span>PC 1440</span></figcaption><a href="before/filter-make-1440.jpg"><img src="before/filter-make-1440.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU — tab 工程から探す, lọc 「製造」</span><span>PC 1440</span></figcaption><a href="after/filter-make-1440.jpg"><img src="after/filter-make-1440.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>SP 390</span></figcaption><a href="before/sec-products-390.jpg"><img src="before/sec-products-390.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>SP 390</span></figcaption><a href="after/sec-products-390.jpg"><img src="after/sec-products-390.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC — lọc 「製造」</span><span>SP 390</span></figcaption><a href="before/filter-make-390.jpg"><img src="before/filter-make-390.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU — lọc 「製造」</span><span>SP 390</span></figcaption><a href="after/filter-make-390.jpg"><img src="after/filter-make-390.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+</section>
+
+<section id="cases">
+  <h2>Case study</h2>
+  <p class="issues">#7</p>
+  <ul class="changes">
+    <li>Case 一井: bảng thông tin (業種/拠点/導入製品/対象工程) và luồng 課題 → 取り組み → 効果 → 現場の声.</li>
+    <li>Bỏ câu trích dẫn đang ghi "インタビュー内容は仮", thay bằng ô <span class="tag">確認中</span>. Theo #27, không đăng lời trích hay con số giả.</li>
+    <li>3 case A/B/C là công ty giả: gắn nhãn 「掲載イメージ」, bỏ link "#" chết, thêm 課題/効果 dạng chữ (không có con số).</li>
+  </ul>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>PC 1440</span></figcaption><a href="before/sec-cases-1440.jpg"><img src="before/sec-cases-1440.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>PC 1440</span></figcaption><a href="after/sec-cases-1440.jpg"><img src="after/sec-cases-1440.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>SP 390</span></figcaption><a href="before/sec-cases-390.jpg"><img src="before/sec-cases-390.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>SP 390</span></figcaption><a href="after/sec-cases-390.jpg"><img src="after/sec-cases-390.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+</section>
+
+<section id="record">
+  <h2>Track record (đã bỏ)</h2>
+  <p class="issues">#13 · #7 Q8</p>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>PC 1440</span></figcaption><a href="before/sec-record-1440.jpg"><img src="before/sec-record-1440.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>—</span></figcaption><p class="empty">Đã bỏ: số giả và logo giả không được hiển thị công khai. Thông tin 3 nước / 4 ngôn ngữ / 自社工場 vẫn ở dải số liệu của hero.</p></figure>
+  </div>
+</section>
+
+<section id="flow">
+  <h2>Quy trình triển khai (mới)</h2>
+  <p class="issues">#5</p>
+  <ul class="changes">
+    <li>5 bước: ご相談 (無料) → 現場の確認 → 小さく試す → 効果を確かめる → ほかの工程へ. Không ghi thời gian cụ thể, chỉ nói thời gian phụ thuộc vào công đoạn, sản phẩm và hiện trạng.</li>
+    <li>Nội dung bước, người phụ trách và phạm vi miễn phí: <span class="tag">確認中</span> (S3/S4).</li>
+  </ul>
+  <div class="pair">
+    <figure><figcaption><span class="a">SAU</span><span>PC 1440</span></figcaption><a href="after/sec-flow-1440.jpg"><img src="after/sec-flow-1440.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>SP 390</span></figcaption><a href="after/sec-flow-390.jpg"><img src="after/sec-flow-390.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>FAQ (mới)</h2>
+  <p class="issues">#18</p>
+  <ul class="changes">
+    <li>7 câu hỏi Sales đề xuất, dạng mở/đóng bằng <code>&lt;details&gt;</code> (dùng được bằng bàn phím, trình đọc màn hình đọc được trạng thái). Câu trả lời 1–6 gắn nhãn <span class="tag">回答案</span>, không khẳng định điều kiện riêng của từng sản phẩm.</li>
+  </ul>
+  <div class="pair">
+    <figure><figcaption><span class="a">SAU — mở 3 câu đầu</span><span>PC 1440</span></figcaption><a href="after/faq-open-1440.jpg"><img src="after/faq-open-1440.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU — mở 3 câu đầu</span><span>SP 390</span></figcaption><a href="after/faq-open-390.jpg"><img src="after/faq-open-390.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Liên hệ</h2>
+  <p class="issues">#17 · #16 · #4</p>
+  <ul class="changes">
+    <li>#17 Thẻ tư vấn của khách hàng to hơn và là luồng chính. Tuyển đối tác thu nhỏ thành một hàng phụ bên dưới. Menu header bỏ 「パートナー募集」 (vẫn còn ở footer và trong phần liên hệ).</li>
+    <li>#16 Thông tin tiếp nhận: tách "xác nhận đã nhận" với "liên lạc trả lời", có giờ tiếp nhận và ngôn ngữ, tất cả gắn nhãn <span class="tag">例</span>. Không đăng số điện thoại.</li>
+    <li>#4 Form yêu cầu tài liệu dạng demo (会社名・お名前・メール bắt buộc, 気になる工程 tùy chọn, đồng ý chính sách bảo mật). Có kiểm tra trường bắt buộc, <b>không gửi đi đâu</b>.</li>
+  </ul>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>PC 1440</span></figcaption><a href="before/sec-contact-1440.jpg"><img src="before/sec-contact-1440.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>PC 1440</span></figcaption><a href="after/sec-contact-1440.jpg"><img src="after/sec-contact-1440.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>SP 390</span></figcaption><a href="before/sec-contact-390.jpg"><img src="before/sec-contact-390.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>SP 390</span></figcaption><a href="after/sec-contact-390.jpg"><img src="after/sec-contact-390.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+</section>
+
+<section id="footer">
+  <h2>Header / Footer</h2>
+  <p class="issues">#9 · #15 · #17</p>
+  <ul class="changes">
+    <li>Menu: 製品・サービス / 導入事例 / iFactiSとは / イベント / 導入の流れ / よくある質問 (theo thứ tự trang mới).</li>
+    <li>#9 Footer: 「運営：一井グループ（運営会社名・所在地は確定後に掲載）」 → 「開発・提供：株式会社スクーティー（自動車部品メーカー一井のグループ企業）」, dùng câu Sales đề xuất, gắn <span class="tag">確認中</span> (P1).</li>
+  </ul>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>PC 1440</span></figcaption><a href="before/sec-footer-1440.jpg"><img src="before/sec-footer-1440.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>PC 1440</span></figcaption><a href="after/sec-footer-1440.jpg"><img src="after/sec-footer-1440.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+  <div class="pair">
+    <figure><figcaption><span class="b">TRƯỚC</span><span>Header PC</span></figcaption><a href="before/sec-header-1440.jpg"><img src="before/sec-header-1440.jpg" alt="" loading="lazy"></a></figure>
+    <figure><figcaption><span class="a">SAU</span><span>Header PC</span></figcaption><a href="after/sec-header-1440.jpg"><img src="after/sec-header-1440.jpg" alt="" loading="lazy"></a></figure>
+  </div>
+</section>
+
+</main>
+</body>
+</html>
